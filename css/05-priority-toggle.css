@@ -1,0 +1,173 @@
+/* =============================================================
+   06 — PRIORITY  &  TOGGLE
+   Maps interaction states (default/hover/focus/active/visited)
+   to specific --style-* steps.
+
+   Usage:  data-priority="primary|secondary|tertiary"
+           data-toggle="selected|unselected"
+   ============================================================= */
+
+/* ── PRIMARY (default) ───────────────────────────────────────── */
+:root,
+[data-priority="primary"] {
+  /* default */
+  --default-base:         var(---style-09);
+  --default-surface:      var(---style-08);
+  --default-border:       var(---style-06);
+  --default-content:      var(---style-01);
+  --default-ring-surface: var(---style-07);
+  --default-ring-border:  var(---style-08);
+  /* hover */
+  --hover-base:           var(---style-08);
+  --hover-surface:        var(---style-09);
+  --hover-content:        var(---style-01);
+  --hover-border:         var(---style-06);
+  --hover-ring-border:    var(---style-07);
+  --hover-ring-surface:   var(---style-02);
+  /* focus */
+  --focus-base:           var(---style-08);
+  --focus-surface:        var(---style-09);
+  --focus-content:        var(---style-01);
+  --focus-border:         var(---style-09);
+  --focus-ring-border:    var(---style-02);
+  --focus-ring-surface:   var(---style-07);
+  /* active */
+  --active-base:          var(---style-10);
+  --active-surface:       var(---style-08);
+  --active-content:       var(---style-01);
+  --active-border:        var(---style-08);
+  --active-ring-border:   var(---style-04);
+  --active-ring-surface:  var(---style-02);
+  /* visited */
+  --visited-base:         var(---style-09);
+  --visited-surface:      var(---style-09);
+  --visited-border:       var(---style-10);
+  --visited-content:      var(---style-01);
+  --visited-ring-border:  var(---style-10);
+  --visited-ring-surface: var(---style-10);
+  /* border-width token */
+  --border-width: var(--border-width-base);
+}
+
+/* ── SECONDARY ───────────────────────────────────────────────── */
+[data-priority="secondary"] {
+  --default-base:         var(---style-01);
+  --default-surface:      var(---style-01);
+  --default-border:       var(---style-08);
+  --default-content:      var(---style-09);
+  --default-ring-surface: var(---style-07);
+  --default-ring-border:  var(---style-08);
+  --hover-base:           var(---style-02);
+  --hover-surface:        var(---style-02);
+  --hover-content:        var(---style-10);
+  --hover-border:         var(---style-08);
+  --hover-ring-border:    var(---style-04);
+  --hover-ring-surface:   var(---style-02);
+  --focus-base:           var(---style-02);
+  --focus-surface:        var(---style-02);
+  --focus-content:        var(---style-10);
+  --focus-border:         var(---style-09);
+  --focus-ring-border:    var(---style-02);
+  --focus-ring-surface:   var(---style-07);
+  --active-base:          var(---style-02);
+  --active-surface:       var(---style-02);
+  --active-content:       var(---style-10);
+  --active-border:        var(---style-08);
+  --active-ring-border:   var(---style-05);
+  --active-ring-surface:  var(---style-03);
+  --visited-base:         var(---style-02);
+  --visited-surface:      var(---style-02);
+  --visited-border:       var(---style-08);
+  --visited-content:      var(---style-08);
+  --visited-ring-border:  var(---style-02);
+  --visited-ring-surface: var(---style-02);
+  --border-width: var(--border-width-base);
+}
+
+/* ── TERTIARY ────────────────────────────────────────────────── */
+[data-priority="tertiary"] {
+  --default-base:         var(--num-0);
+  --default-surface:      var(--num-0);
+  --default-border:       var(---style-05);
+  --default-content:      var(---style-09);
+  --default-ring-surface: var(---style-02);
+  --default-ring-border:  var(---style-07);
+  --hover-base:           var(---style-00);
+  --hover-surface:        var(---style-01);
+  --hover-content:        var(---style-12);
+  --hover-border:         var(---style-07);
+  --hover-ring-border:    var(---style-03);
+  --hover-ring-surface:   var(---style-02);
+  --focus-base:           var(---style-01);
+  --focus-surface:        var(---style-01);
+  --focus-content:        var(---style-10);
+  --focus-border:         var(---style-08);
+  --focus-ring-border:    var(---style-01);
+  --focus-ring-surface:   var(---style-05);
+  --active-base:          var(---style-00);
+  --active-surface:       var(---style-01);
+  --active-content:       var(---style-10);
+  --active-border:        var(---style-10);
+  --active-ring-border:   var(---style-05);
+  --active-ring-surface:  var(---style-03);
+  --visited-base:         var(---style-02);
+  --visited-surface:      var(---style-02);
+  --visited-border:       var(---style-08);
+  --visited-content:      var(---style-08);
+  --visited-ring-border:  var(---style-02);
+  --visited-ring-surface: var(---style-02);
+  --border-width: var(--border-width-sm-base);
+}
+
+/* ── TOGGLE : UNSELECTED (default) ───────────────────────────── */
+:root,
+[data-toggle="unselected"] {
+  --default-content:        var(---style-09);
+  --default-border:         var(---style-07);
+  --default-surface:        var(--num-0);
+  --default-base:           var(--num-0);
+  --default-ring-surface:   var(--num-0);
+  --default-ring-border:    var(---style-transparent);
+  --hover-surface:          var(---style-01);
+  --hover-border:           var(---style-07);
+  --hover-ring-surface:     var(---style-04);
+  --hover-ring-border:      var(---style-02);
+  --focus-content:          var(---style-09);
+  --focus-border:           var(---style-08);
+  --focus-surface:          var(---style-01);
+  --focus-base:             var(--num-0);
+  --focus-ring-surface:     var(---style-10);
+  --focus-ring-border:      transparent;
+  --active-content:         var(---style-09);
+  --active-border:          var(---style-04);
+  --active-surface:         var(---style-01);
+  --active-base:            var(--num-0);
+  --active-ring-surface:    var(---style-07);
+  --active-ring-border:     var(---style-09);
+}
+
+/* ── TOGGLE : SELECTED ───────────────────────────────────────── */
+[data-toggle="selected"] {
+  --default-content:        var(---style-01);
+  --default-border:         var(---style-10);
+  --default-surface:        var(---style-08);
+  --default-base:           var(--num-0);
+  --default-ring-surface:   var(--num-0);
+  --default-ring-border:    var(---style-transparent);
+  --hover-surface:          var(---style-09);
+  --hover-border:           var(---style-06);
+  --hover-ring-surface:     var(---style-04);
+  --hover-ring-border:      var(---style-01);
+  --focus-content:          var(---style-01);
+  --focus-border:           var(---style-07);
+  --focus-surface:          var(---style-08);
+  --focus-base:             var(--num-0);
+  --focus-ring-surface:     var(---style-10);
+  --focus-ring-border:      transparent;
+  --active-content:         var(---style-01);
+  --active-border:          var(---style-04);
+  --active-surface:         var(---style-09);
+  --active-base:            var(--num-0);
+  --active-ring-surface:    var(---style-07);
+  --active-ring-border:     var(---style-10);
+}

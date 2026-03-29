@@ -1,0 +1,387 @@
+/* =============================================================
+   02 — THEME  (dark / light)
+   Remaps primitive palette steps to semantic direction.
+   Dark mode inverts the scale (primitive-11 = semantic-01).
+   Light mode keeps the same direction.
+
+   Usage:  <html data-theme="dark">  or  <html data-theme="light">
+   Default (no attribute) = dark.
+   ============================================================= */
+
+/* ── DARK (default) ─────────────────────────────────────────── */
+:root,
+[data-theme="dark"] {
+
+  /* Core accent colours (same in both themes) */
+  --core-jupiter: var(--color-jupiter-06);
+  --core-saturn:  var(--color-saturn-06);
+  --core-neptune: var(--color-neptune-06);
+  --core-uranus:  var(--color-uranus-06);
+  --core-cosmic:  var(--color-cosmic-06);
+  --core-nebula:  var(--color-nebula-06);
+
+  /* Transparent */
+  --color-transparent: var(--color-transparent-dark);
+
+  /* Eclipse grey  — inverted (dark bg → light fg) */
+  --grey-eclipse-01: var(--color-eclipse-11);
+  --grey-eclipse-02: var(--color-eclipse-10);
+  --grey-eclipse-03: var(--color-eclipse-09);
+  --grey-eclipse-04: var(--color-eclipse-08);
+  --grey-eclipse-05: var(--color-eclipse-07);
+  --grey-eclipse-06: var(--color-eclipse-06);
+  --grey-eclipse-07: var(--color-eclipse-05);
+  --grey-eclipse-08: var(--color-eclipse-04);
+  --grey-eclipse-09: var(--color-eclipse-03);
+  --grey-eclipse-10: var(--color-eclipse-02);
+  --grey-eclipse-11: var(--color-eclipse-01);
+  --overlay-eclipse-light:   var(--color-transparent-light);
+  --overlay-eclipse-light-2: var(--color-transparent-light-20);
+  --overlay-eclipse-light-3: var(--color-transparent-light-40);
+
+  /* Onyx grey — inverted */
+  --grey-onyx-01: var(--color-onyx-11);
+  --grey-onyx-02: var(--color-onyx-10);
+  --grey-onyx-03: var(--color-onyx-09);
+  --grey-onyx-04: var(--color-onyx-08);
+  --grey-onyx-05: var(--color-onyx-07);
+  --grey-onyx-06: var(--color-onyx-06);
+  --grey-onyx-07: var(--color-onyx-05);
+  --grey-onyx-08: var(--color-onyx-04);
+  --grey-onyx-09: var(--color-onyx-03);
+  --grey-onyx-10: var(--color-onyx-02);
+  --grey-onyx-11: var(--color-onyx-01);
+
+  /* Echo grey — inverted */
+  --grey-echo-01: var(--color-echo-11);
+  --grey-echo-02: var(--color-echo-09);
+  --grey-echo-03: var(--color-echo-08);
+  --grey-echo-04: var(--color-echo-07);
+  --grey-echo-05: var(--color-echo-06);
+  --grey-echo-06: var(--color-echo-05);
+  --grey-echo-07: var(--color-echo-04);
+  --grey-echo-08: var(--color-echo-03);
+  --grey-echo-09: var(--color-echo-02);
+  --grey-echo-10: var(--color-echo-01);
+  --grey-echo-11: var(--color-echo-01);
+
+  /* Jupiter brand — inverted */
+  --brand-jupiter-01: var(--color-jupiter-11);
+  --brand-jupiter-02: var(--color-jupiter-10);
+  --brand-jupiter-03: var(--color-jupiter-09);
+  --brand-jupiter-04: var(--color-jupiter-08);
+  --brand-jupiter-05: var(--color-jupiter-07);
+  --brand-jupiter-06: var(--color-jupiter-06);
+  --brand-jupiter-07: var(--color-jupiter-05);
+  --brand-jupiter-08: var(--color-jupiter-04);
+  --brand-jupiter-09: var(--color-jupiter-03);
+  --brand-jupiter-10: var(--color-jupiter-02);
+  --brand-jupiter-11: var(--color-jupiter-01);
+
+  /* Uranus brand — inverted */
+  --brand-uranus-01: var(--color-uranus-11);
+  --brand-uranus-02: var(--color-uranus-10);
+  --brand-uranus-03: var(--color-uranus-09);
+  --brand-uranus-04: var(--color-uranus-08);
+  --brand-uranus-05: var(--color-uranus-07);
+  --brand-uranus-06: var(--color-uranus-06);
+  --brand-uranus-07: var(--color-uranus-05);
+  --brand-uranus-08: var(--color-uranus-04);
+  --brand-uranus-09: var(--color-uranus-03);
+  --brand-uranus-10: var(--color-uranus-02);
+  --brand-uranus-11: var(--color-uranus-01);
+
+  /* Neptune brand — inverted */
+  --brand-neptune-01: var(--color-neptune-11);
+  --brand-neptune-02: var(--color-neptune-10);
+  --brand-neptune-03: var(--color-neptune-09);
+  --brand-neptune-04: var(--color-neptune-08);
+  --brand-neptune-05: var(--color-neptune-07);
+  --brand-neptune-06: var(--color-neptune-06);
+  --brand-neptune-07: var(--color-neptune-05);
+  --brand-neptune-08: var(--color-neptune-04);
+  --brand-neptune-09: var(--color-neptune-03);
+  --brand-neptune-10: var(--color-neptune-02);
+  --brand-neptune-11: var(--color-neptune-01);
+
+  /* Saturn brand — inverted */
+  --brand-saturn-01: var(--color-saturn-11);
+  --brand-saturn-02: var(--color-saturn-10);
+  --brand-saturn-03: var(--color-saturn-09);
+  --brand-saturn-04: var(--color-saturn-08);
+  --brand-saturn-05: var(--color-saturn-07);
+  --brand-saturn-06: var(--color-saturn-06);
+  --brand-saturn-07: var(--color-saturn-05);
+  --brand-saturn-08: var(--color-saturn-04);
+  --brand-saturn-09: var(--color-saturn-03);
+  --brand-saturn-10: var(--color-saturn-02);
+  --brand-saturn-11: var(--color-saturn-01);
+
+  /* Nebula CTA — inverted */
+  --cta-nebula-01: var(--color-nebula-11);
+  --cta-nebula-02: var(--color-nebula-10);
+  --cta-nebula-03: var(--color-nebula-09);
+  --cta-nebula-04: var(--color-nebula-08);
+  --cta-nebula-05: var(--color-nebula-07);
+  --cta-nebula-06: var(--color-nebula-06);
+  --cta-nebula-07: var(--color-nebula-05);
+  --cta-nebula-08: var(--color-nebula-04);
+  --cta-nebula-09: var(--color-nebula-03);
+  --cta-nebula-10: var(--color-nebula-02);
+  --cta-nebula-11: var(--color-nebula-01);
+  --overlay-nebula-dark:   var(--color-transparent-dark);
+  --overlay-nebula-dark-2: var(--color-transparent-dark-20);
+  --overlay-nebula-dark-3: var(--color-transparent-dark-40);
+
+  /* Cosmic CTA — inverted */
+  --cta-cosmic-01: var(--color-cosmic-11);
+  --cta-cosmic-02: var(--color-cosmic-10);
+  --cta-cosmic-03: var(--color-cosmic-09);
+  --cta-cosmic-04: var(--color-cosmic-08);
+  --cta-cosmic-05: var(--color-cosmic-07);
+  --cta-cosmic-06: var(--color-cosmic-06);
+  --cta-cosmic-07: var(--color-cosmic-05);
+  --cta-cosmic-08: var(--color-cosmic-04);
+  --cta-cosmic-09: var(--color-cosmic-03);
+  --cta-cosmic-10: var(--color-cosmic-02);
+  --cta-cosmic-11: var(--color-cosmic-01);
+
+  /* Info alert — inverted */
+  --alert-info-01: var(--color-info-11);
+  --alert-info-02: var(--color-info-10);
+  --alert-info-03: var(--color-info-09);
+  --alert-info-04: var(--color-info-08);
+  --alert-info-05: var(--color-info-07);
+  --alert-info-06: var(--color-info-06);
+  --alert-info-07: var(--color-info-05);
+  --alert-info-08: var(--color-info-04);
+  --alert-info-09: var(--color-info-03);
+  --alert-info-10: var(--color-info-02);
+  --alert-info-11: var(--color-info-01);
+
+  /* Warning alert — inverted */
+  --alert-warning-01: var(--color-warning-11);
+  --alert-warning-02: var(--color-warning-10);
+  --alert-warning-03: var(--color-warning-09);
+  --alert-warning-04: var(--color-warning-08);
+  --alert-warning-05: var(--color-warning-07);
+  --alert-warning-06: var(--color-warning-06);
+  --alert-warning-07: var(--color-warning-05);
+  --alert-warning-08: var(--color-warning-04);
+  --alert-warning-09: var(--color-warning-03);
+  --alert-warning-10: var(--color-warning-02);
+  --alert-warning-11: var(--color-warning-01);
+
+  /* Success alert — inverted */
+  --alert-success-01: var(--color-success-11);
+  --alert-success-02: var(--color-success-10);
+  --alert-success-03: var(--color-success-09);
+  --alert-success-04: var(--color-success-08);
+  --alert-success-05: var(--color-success-07);
+  --alert-success-06: var(--color-success-06);
+  --alert-success-07: var(--color-success-05);
+  --alert-success-08: var(--color-success-04);
+  --alert-success-09: var(--color-success-03);
+  --alert-success-10: var(--color-success-02);
+  --alert-success-11: var(--color-success-01);
+
+  /* Error alert — inverted */
+  --alert-error-01: var(--color-error-11);
+  --alert-error-02: var(--color-error-10);
+  --alert-error-03: var(--color-error-09);
+  --alert-error-04: var(--color-error-08);
+  --alert-error-05: var(--color-error-07);
+  --alert-error-06: var(--color-error-06);
+  --alert-error-07: var(--color-error-05);
+  --alert-error-08: var(--color-error-04);
+  --alert-error-09: var(--color-error-03);
+  --alert-error-10: var(--color-error-02);
+  --alert-error-11: var(--color-error-01);
+  --overlay-error-light:   var(--color-transparent-light);
+  --overlay-error-light-2: var(--color-transparent-light-20);
+  --overlay-error-light-3: var(--color-transparent-light-40);
+}
+
+/* ── LIGHT ───────────────────────────────────────────────────── */
+[data-theme="light"] {
+
+  --color-transparent: var(--color-transparent-light);
+
+  /* Eclipse — same direction */
+  --grey-eclipse-01: var(--color-eclipse-01);
+  --grey-eclipse-02: var(--color-eclipse-02);
+  --grey-eclipse-03: var(--color-eclipse-03);
+  --grey-eclipse-04: var(--color-eclipse-04);
+  --grey-eclipse-05: var(--color-eclipse-05);
+  --grey-eclipse-06: var(--color-eclipse-06);
+  --grey-eclipse-07: var(--color-eclipse-07);
+  --grey-eclipse-08: var(--color-eclipse-08);
+  --grey-eclipse-09: var(--color-eclipse-09);
+  --grey-eclipse-10: var(--color-eclipse-10);
+  --grey-eclipse-11: var(--color-eclipse-11);
+  --overlay-eclipse-dark:   var(--color-transparent-dark);
+  --overlay-eclipse-dark-2: var(--color-transparent-dark-20);
+  --overlay-eclipse-dark-3: var(--color-transparent-dark-40);
+
+  /* Onyx — same direction */
+  --grey-onyx-01: var(--color-onyx-01);
+  --grey-onyx-02: var(--color-onyx-02);
+  --grey-onyx-03: var(--color-onyx-03);
+  --grey-onyx-04: var(--color-onyx-04);
+  --grey-onyx-05: var(--color-onyx-05);
+  --grey-onyx-06: var(--color-onyx-06);
+  --grey-onyx-07: var(--color-onyx-07);
+  --grey-onyx-08: var(--color-onyx-08);
+  --grey-onyx-09: var(--color-onyx-09);
+  --grey-onyx-10: var(--color-onyx-10);
+  --grey-onyx-11: var(--color-onyx-11);
+
+  /* Echo — same direction */
+  --grey-echo-01: var(--color-echo-01);
+  --grey-echo-02: var(--color-echo-02);
+  --grey-echo-03: var(--color-echo-03);
+  --grey-echo-04: var(--color-echo-05);
+  --grey-echo-05: var(--color-echo-05);
+  --grey-echo-06: var(--color-echo-06);
+  --grey-echo-07: var(--color-echo-07);
+  --grey-echo-08: var(--color-echo-08);
+  --grey-echo-09: var(--color-echo-09);
+  --grey-echo-10: var(--color-echo-10);
+  --grey-echo-11: var(--color-echo-11);
+
+  /* Jupiter — same direction */
+  --brand-jupiter-01: var(--color-jupiter-01);
+  --brand-jupiter-02: var(--color-jupiter-02);
+  --brand-jupiter-03: var(--color-jupiter-03);
+  --brand-jupiter-04: var(--color-jupiter-04);
+  --brand-jupiter-05: var(--color-jupiter-05);
+  --brand-jupiter-06: var(--color-jupiter-06);
+  --brand-jupiter-07: var(--color-jupiter-07);
+  --brand-jupiter-08: var(--color-jupiter-08);
+  --brand-jupiter-09: var(--color-jupiter-09);
+  --brand-jupiter-10: var(--color-jupiter-10);
+  --brand-jupiter-11: var(--color-jupiter-11);
+
+  /* Uranus — same direction */
+  --brand-uranus-01: var(--color-uranus-01);
+  --brand-uranus-02: var(--color-uranus-02);
+  --brand-uranus-03: var(--color-uranus-03);
+  --brand-uranus-04: var(--color-uranus-04);
+  --brand-uranus-05: var(--color-uranus-05);
+  --brand-uranus-06: var(--color-uranus-06);
+  --brand-uranus-07: var(--color-uranus-07);
+  --brand-uranus-08: var(--color-uranus-08);
+  --brand-uranus-09: var(--color-uranus-09);
+  --brand-uranus-10: var(--color-uranus-10);
+  --brand-uranus-11: var(--color-uranus-11);
+
+  /* Neptune — same direction */
+  --brand-neptune-01: var(--color-neptune-01);
+  --brand-neptune-02: var(--color-neptune-02);
+  --brand-neptune-03: var(--color-neptune-03);
+  --brand-neptune-04: var(--color-neptune-04);
+  --brand-neptune-05: var(--color-neptune-05);
+  --brand-neptune-06: var(--color-neptune-06);
+  --brand-neptune-07: var(--color-neptune-07);
+  --brand-neptune-08: var(--color-neptune-08);
+  --brand-neptune-09: var(--color-neptune-09);
+  --brand-neptune-10: var(--color-neptune-10);
+  --brand-neptune-11: var(--color-neptune-11);
+
+  /* Saturn — same direction */
+  --brand-saturn-01: var(--color-saturn-01);
+  --brand-saturn-02: var(--color-saturn-02);
+  --brand-saturn-03: var(--color-saturn-03);
+  --brand-saturn-04: var(--color-saturn-04);
+  --brand-saturn-05: var(--color-saturn-05);
+  --brand-saturn-06: var(--color-saturn-06);
+  --brand-saturn-07: var(--color-saturn-07);
+  --brand-saturn-08: var(--color-saturn-08);
+  --brand-saturn-09: var(--color-saturn-09);
+  --brand-saturn-10: var(--color-saturn-10);
+  --brand-saturn-11: var(--color-saturn-11);
+
+  /* Nebula CTA — same direction */
+  --cta-nebula-01: var(--color-nebula-01);
+  --cta-nebula-02: var(--color-nebula-02);
+  --cta-nebula-03: var(--color-nebula-03);
+  --cta-nebula-04: var(--color-nebula-04);
+  --cta-nebula-05: var(--color-nebula-05);
+  --cta-nebula-06: var(--color-nebula-06);
+  --cta-nebula-07: var(--color-nebula-07);
+  --cta-nebula-08: var(--color-nebula-08);
+  --cta-nebula-09: var(--color-nebula-09);
+  --cta-nebula-10: var(--color-nebula-10);
+  --cta-nebula-11: var(--color-nebula-11);
+  --overlay-nebula-light:   var(--color-transparent-light);
+  --overlay-nebula-light-2: var(--color-transparent-light-20);
+  --overlay-nebula-light-3: var(--color-transparent-light-40);
+
+  /* Cosmic CTA — same direction */
+  --cta-cosmic-01: var(--color-cosmic-01);
+  --cta-cosmic-02: var(--color-cosmic-02);
+  --cta-cosmic-03: var(--color-cosmic-03);
+  --cta-cosmic-04: var(--color-cosmic-04);
+  --cta-cosmic-05: var(--color-cosmic-05);
+  --cta-cosmic-06: var(--color-cosmic-06);
+  --cta-cosmic-07: var(--color-cosmic-07);
+  --cta-cosmic-08: var(--color-cosmic-08);
+  --cta-cosmic-09: var(--color-cosmic-09);
+  --cta-cosmic-10: var(--color-cosmic-10);
+  --cta-cosmic-11: var(--color-cosmic-11);
+
+  /* Info — same direction */
+  --alert-info-01: var(--color-info-01);
+  --alert-info-02: var(--color-info-02);
+  --alert-info-03: var(--color-info-03);
+  --alert-info-04: var(--color-info-04);
+  --alert-info-05: var(--color-info-05);
+  --alert-info-06: var(--color-info-06);
+  --alert-info-07: var(--color-info-07);
+  --alert-info-08: var(--color-info-08);
+  --alert-info-09: var(--color-info-09);
+  --alert-info-10: var(--color-info-10);
+  --alert-info-11: var(--color-info-11);
+
+  /* Warning — same direction */
+  --alert-warning-01: var(--color-warning-01);
+  --alert-warning-02: var(--color-warning-02);
+  --alert-warning-03: var(--color-warning-03);
+  --alert-warning-04: var(--color-warning-04);
+  --alert-warning-05: var(--color-warning-05);
+  --alert-warning-06: var(--color-warning-06);
+  --alert-warning-07: var(--color-warning-07);
+  --alert-warning-08: var(--color-warning-08);
+  --alert-warning-09: var(--color-warning-09);
+  --alert-warning-10: var(--color-warning-10);
+  --alert-warning-11: var(--color-warning-11);
+
+  /* Success — same direction */
+  --alert-success-01: var(--color-success-01);
+  --alert-success-02: var(--color-success-02);
+  --alert-success-03: var(--color-success-03);
+  --alert-success-04: var(--color-success-04);
+  --alert-success-05: var(--color-success-05);
+  --alert-success-06: var(--color-success-06);
+  --alert-success-07: var(--color-success-07);
+  --alert-success-08: var(--color-success-08);
+  --alert-success-09: var(--color-success-09);
+  --alert-success-10: var(--color-success-10);
+  --alert-success-11: var(--color-success-11);
+
+  /* Error — same direction */
+  --alert-error-01: var(--color-error-01);
+  --alert-error-02: var(--color-error-02);
+  --alert-error-03: var(--color-error-03);
+  --alert-error-04: var(--color-error-04);
+  --alert-error-05: var(--color-error-05);
+  --alert-error-06: var(--color-error-06);
+  --alert-error-07: var(--color-error-07);
+  --alert-error-08: var(--color-error-08);
+  --alert-error-09: var(--color-error-09);
+  --alert-error-10: var(--color-error-10);
+  --alert-error-11: var(--color-error-11);
+  --overlay-error-dark:   var(--color-transparent-dark);
+  --overlay-error-dark-2: var(--color-transparent-dark-20);
+  --overlay-error-dark-3: var(--color-transparent-dark-40);
+}

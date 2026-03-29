@@ -1,0 +1,171 @@
+/* =============================================================
+   TYPOGRAPHY
+   Font family, weight, style, and responsive size scale.
+
+   Usage:
+     data-text-family="primary|secondary|wireframe"
+     data-text-weight="normal|medium|semi-bold|light"
+     data-text-style="none|italic"
+
+   The composed --text-family-mode-family and
+   --text-weight-mode-weight variables are what components use.
+   ============================================================= */
+
+/* ── FONT FAMILIES ───────────────────────────────────────────── */
+:root,
+[data-text-family="primary"] {
+  --family: "Oswald", sans-serif;
+}
+[data-text-family="secondary"] {
+  --family: "Nunito Sans", sans-serif;
+}
+[data-text-family="wireframe"] {
+  --family: "Redacted Script", cursive;
+}
+
+/* ── FONT WEIGHTS ────────────────────────────────────────────── */
+:root,
+[data-text-weight="normal"] {
+  --none-weight:   Normal;
+  --italic-weight: Italic;
+}
+[data-text-weight="medium"] {
+  --none-weight:   Medium;
+  --italic-weight: Medium Italic;
+}
+[data-text-weight="semi-bold"] {
+  --none-weight:   SemiBold;
+  --italic-weight: SemiBold Italic;
+}
+[data-text-weight="light"] {
+  --none-weight:   Light;
+  --italic-weight: Light Italic;
+}
+
+/* ── FONT STYLE ──────────────────────────────────────────────── */
+:root,
+[data-text-style="none"] {
+  --style: var(--none-weight);
+}
+[data-text-style="italic"] {
+  --style: var(--italic-weight);
+}
+
+/* ── COMPOSED TOKENS (used by components) ────────────────────── */
+:root {
+  --text-family-mode-family: var(--family);
+  --text-weight-mode-weight: var(--style);
+
+  /* Manual weight names (available for direct use) */
+  --text-weight-manual-light:    Light;
+  --text-weight-manual-normal:   Normal;
+  --text-weight-manual-medium:   Medium;
+  --text-weight-manual-bold:     SemiBold;
+  --text-style-manual-light:     Light Italic;
+  --text-style-manual-normal:    Italic;
+  --text-style-manual-medium:    Medium Italic;
+  --text-style-manual-semibold:  SemiBold Italic;
+  --text-style-manual-bold:      Bold Italic;
+
+  /* Manual family names */
+  --text-family-manual-primary:    "Oswald", sans-serif;
+  --text-family-manual-secondary:  "Nunito Sans", sans-serif;
+  --text-family-manual-wireframes: "Redacted Script", cursive;
+}
+
+/* ── RESPONSIVE TEXT SIZE SCALE ──────────────────────────────── */
+/* Defaults to laptop values.  Override per device breakpoint.   */
+
+/* --- LAPTOP --------------------------------------------------- */
+:root,
+[data-device="laptop"] {
+  --text-3xs:  0.5625rem;    /* 9px    */
+  --text-2xs:  0.677rem;     /* 10.83px */
+  --text-xs:   0.8125rem;    /* 13px   */
+  --text-sm:   0.96875rem;   /* 15.5px */
+  --text-base: 1.0625rem;    /* 17px   */
+  --text-lg:   1.18125rem;   /* 18.9px */
+  --text-xl:   1.3925rem;    /* 22.28px */
+  --text-2xl:  1.67125rem;   /* 26.74px */
+  --text-3xl:  1.99313rem;   /* 31.89px */
+  --text-4xl:  2.36631rem;   /* 37.86px */
+  --text-5xl:  3.32875rem;   /* 53.26px */
+  --text-6xl:  3.99375rem;   /* 63.9px  */
+  --text-7xl:  4.73625rem;   /* 75.78px */
+}
+
+/* --- MOBILE --------------------------------------------------- */
+[data-device="mobile"] {
+  --text-3xs:  0.520625rem;  /* 8.33px */
+  --text-2xs:  0.625rem;     /* 10px   */
+  --text-xs:   0.75rem;      /* 12px   */
+  --text-sm:   0.875rem;     /* 14px   */
+  --text-base: 1rem;         /* 16px   */
+  --text-lg:   1.125rem;     /* 18px   */
+  --text-xl:   1.25rem;      /* 20px   */
+  --text-2xl:  1.5rem;       /* 24px   */
+  --text-3xl:  1.75rem;      /* 28px   */
+  --text-4xl:  2rem;         /* 32px   */
+  --text-5xl:  2.5rem;       /* 40px   */
+  --text-6xl:  3rem;         /* 48px   */
+  --text-7xl:  3.375rem;     /* 54px   */
+}
+
+/* --- TABLET --------------------------------------------------- */
+[data-device="tablet"] {
+  --text-3xs:  0.55rem;      /* 8.8px   */
+  --text-2xs:  0.659375rem;  /* 10.55px */
+  --text-xs:   0.791875rem;  /* 12.67px */
+  --text-sm:   0.9375rem;    /* 15px    */
+  --text-base: 1.03125rem;   /* 16.5px  */
+  --text-lg:   1.1625rem;    /* 18.6px  */
+  --text-xl:   1.345rem;     /* 21.52px */
+  --text-2xl:  1.614375rem;  /* 25.83px */
+  --text-3xl:  1.911875rem;  /* 30.59px */
+  --text-4xl:  2.244375rem;  /* 35.91px */
+  --text-5xl:  3.0525rem;    /* 48.84px */
+  --text-6xl:  3.6625rem;    /* 58.6px  */
+  --text-7xl:  4.282rem;     /* 68.52px */
+}
+
+/* --- DESKTOP -------------------------------------------------- */
+[data-device="desktop"] {
+  --text-3xs:  0.57875rem;   /* 9.26px  */
+  --text-2xs:  0.694375rem;  /* 11.11px */
+  --text-xs:   0.833125rem;  /* 13.33px */
+  --text-sm:   1rem;         /* 16px    */
+  --text-base: 1.125rem;     /* 18px    */
+  --text-lg:   1.2rem;       /* 19.2px  */
+  --text-xl:   1.44rem;      /* 23.04px */
+  --text-2xl:  1.728125rem;  /* 27.65px */
+  --text-3xl:  2.07375rem;   /* 33.18px */
+  --text-4xl:  2.48813rem;   /* 39.81px */
+  --text-5xl:  3.604375rem;  /* 57.67px */
+  --text-6xl:  4.325rem;     /* 69.2px  */
+  --text-7xl:  5.19rem;      /* 83.04px */
+}
+
+/* ── SEMANTIC TEXT SIZE TOKENS (device-independent names) ────── */
+:root {
+  --text-size-3xs:  var(--text-3xs);
+  --text-size-2xs:  var(--text-2xs);
+  --text-size-xs:   var(--text-xs);
+  --text-size-sm:   var(--text-sm);
+  --text-size-base: var(--text-base);
+  --text-size-lg:   var(--text-lg);
+  --text-size-xl:   var(--text-xl);
+  --text-size-2xl:  var(--text-2xl);
+  --text-size-3xl:  var(--text-3xl);
+  --text-size-4xl:  var(--text-4xl);
+  --text-size-5xl:  var(--text-5xl);
+  --text-size-6xl:  var(--text-6xl);
+  --text-size-7xl:  var(--text-7xl);
+
+  /* Letter-spacing and line-height (currently 0 — override as needed) */
+  --text-tracking-tight:  0;
+  --text-tracking-normal: 0;
+  --text-tracking-wide:   0;
+  --text-leading-tight:   0;
+  --text-leading-normal:  0;
+  --text-leading-wide:    0;
+}

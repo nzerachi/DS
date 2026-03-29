@@ -1,0 +1,102 @@
+/**
+ * Universal Design System — Design Tokens
+ * Source: Figma file "Universal Design System" (Dev Launchers)
+ * Generated from variable definitions
+ *
+ * NOTE: Some color tokens (e.g. content/01) resolve to different values
+ * depending on the active mode/theme applied to a frame in Figma.
+ * The values below reflect the dark/default mode.
+ */
+
+:root {
+  /* ============================================================
+     BASE — Neutral scale
+     ============================================================ */
+  --base-00: #000000;
+  --base-04: #292929;
+
+  /* ============================================================
+     CONTENT — Text & icon colors
+     ============================================================ */
+  --content-01: #f0dc5b;   /* primary / accent text — dark mode */
+  --content-02: #e0dbdc;   /* secondary text */
+  --content-03: #f0edee;   /* tertiary text */
+  --content-04: #ffffff;   /* inverse / high-contrast text */
+
+  /* ============================================================
+     CORE — Brand / planet palette
+     ============================================================ */
+  --core-jupiter: #ff7f0e;
+  --core-saturn:  #ffab00;
+  --core-uranus:  #81c3d7;
+  --core-neptune: #3a7ca5;
+  --core-nebula:  #7339ac;
+  --core-cosmic:  #394cac;
+
+  /* ============================================================
+     SURFACE — Background colors
+     ============================================================ */
+  --surface-01: #000000;
+
+  /* ============================================================
+     INTERACTIVE — Component states
+     ============================================================ */
+  --interactive-content: #e0dbdc;
+  --interactive-surface: #000000;
+  --interactive-border:  #a99fa0;
+
+  /* ============================================================
+     TYPOGRAPHY — Family & weight
+     ============================================================ */
+  --text-family-mode-family: "Oswald", sans-serif;
+  --text-weight-mode-weight: 400; /* Normal */
+
+  /* ============================================================
+     TYPOGRAPHY — Size scale (px)
+     ============================================================ */
+  --text-size-sm:  15.5px;
+  --text-size-lg:  18.9px;
+  --text-size-5xl: 53.26px;
+
+  /* ============================================================
+     GAP — Spacing scale (px)
+     ============================================================ */
+  --gap-0:   0px;
+  --gap-xs:  4px;
+  --gap-md:  8px;
+  --gap-3xl: 24px;
+  --gap-4xl: 32px;
+
+  /* ============================================================
+     PADDING — Padding scale (px)
+     ============================================================ */
+  --padding-none: 0px;
+  --padding-2xl:  24px;
+
+  /* ============================================================
+     BORDER WIDTH (px)
+     ============================================================ */
+  --border-width-sm:   1px;
+  --border-width-base: 2px;
+  --border-width-md:   4px;
+
+  /* ============================================================
+     BORDER RADIUS (px)
+     ============================================================ */
+  --rounded-none: 0px;
+  --rounded-xs:   6px;
+  --rounded-base: 12px;
+
+  /* ============================================================
+     OPACITY (0–100 scale)
+     ============================================================ */
+  --opacity: 100;
+
+  /* ============================================================
+     TOGGLE / RING — Inner-shadow effect tokens
+     ============================================================ */
+  --toggle-ring-surface:        #000000;
+  --toggle-ring-surface-spread: 0px;
+  --toggle-ring-border:         transparent; /* #00000000 */
+  --toggle-ring-border-spread:  0px;
+}

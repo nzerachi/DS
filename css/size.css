@@ -1,0 +1,171 @@
+/* =============================================================
+   SIZE  —  component sizing tokens
+   Controls icon, avatar, button, tag, pill, and toggle dims.
+
+   Usage:  data-size="sm|base|lg|xl"
+   ============================================================= */
+
+/* ── ICON SIZES (shared across all sizes) ────────────────────── */
+:root {
+  --size-icon-3xs: var(--num-12);   /* 12px  */
+  --size-icon-2xs: var(--num-16);   /* 16px  */
+  --size-icon-xs:  var(--num-18);   /* 18px  */
+  --size-icon-sm:  var(--num-20);   /* 20px  */
+  --size-icon-base:var(--num-24);   /* 24px  */
+  --size-icon-md:  var(--num-32);   /* 32px  */
+  --size-icon-lg:  var(--num-48);   /* 48px  */
+  --size-icon-xl:  var(--num-64);   /* 64px  */
+  --size-icon-2xl: var(--num-128);  /* 128px */
+  --size-icon-3xl: var(--num-256);  /* 256px */
+  --size-icon-4xl: var(--num-512);  /* 512px */
+}
+
+/* ── BASE ────────────────────────────────────────────────────── */
+:root,
+[data-size="base"] {
+  /* Avatar */
+  --size-avatar:         var(--num-32);   /* 32px */
+  --size-avatar-initial: var(--num-16);   /* 16px */
+  /* Button */
+  --size-button-text: var(--text-size-base);
+  --size-button-icon: var(--size-icon-sm);
+  --size-button-x:    var(--padding-md);
+  --size-button-y:    var(--padding-md);
+  /* Tags */
+  --size-tags-text: var(--text-size-base);
+  --size-tags-icon: var(--size-icon-sm);
+  --size-tags-x:    var(--padding-md);
+  --size-tags-y:    var(--padding-md);
+  /* Pill */
+  --size-pill-text: var(--text-size-base);
+  --size-pill-icon: var(--size-icon-sm);
+  --size-pill-x:    var(--padding-md);
+  --size-pill-y:    var(--padding-base-sm);
+  /* Toggle */
+  --toggle-size:                 var(--num-32);  /* 32px */
+  --toggle-size-x:               var(--num-64);  /* 64px */
+  --toggle-rounded-outside:      var(--rounded-sm);
+  --toggle-rounded-inside:       var(--rounded-2xs);
+  --toggle-padding-inside:       var(--padding-base-sm);
+  --toggle-padding-outside:      var(--padding-sm);
+  --toggle-default-border-width: var(--border-width-sm-base);
+  --toggle-default-ring-border-spread: var(--border-width-none);
+  --toggle-default-ring-surface-spread: var(--border-width-none);
+  --toggle-hover-border-width:   var(--border-width-md-base);
+  --toggle-hover-ring-border-spread: var(--border-width-base);
+  --toggle-hover-ring-surface-spread: var(--border-width-md);
+  --toggle-focus-border-width:   var(--border-width-base);
+  --toggle-focus-ring-border-spread: var(--border-width-md);
+  --toggle-focus-ring-surface-spread: var(--border-width-lg);
+  --toggle-active-border-width:  var(--border-width-base);
+  --toggle-active-ring-border-spread: var(--border-width-base);
+  --toggle-active-ring-surface-spread: var(--border-width-md);
+}
+
+/* ── SM ──────────────────────────────────────────────────────── */
+[data-size="sm"] {
+  --size-avatar:         var(--num-24);   /* 24px */
+  --size-avatar-initial: var(--num-14);   /* 14px */
+  --size-button-text: var(--text-size-sm);
+  --size-button-icon: var(--size-icon-xs);
+  --size-button-x:    var(--padding-md);
+  --size-button-y:    var(--padding-md);
+  --size-tags-text: var(--text-size-sm);
+  --size-tags-icon: var(--size-icon-xs);
+  --size-tags-x:    var(--padding-base);
+  --size-tags-y:    var(--padding-base-sm);
+  --size-pill-text: var(--text-size-sm);
+  --size-pill-icon: var(--size-icon-xs);
+  --size-pill-x:    var(--padding-base);
+  --size-pill-y:    var(--padding-sm);
+  --toggle-size:                 var(--num-24);
+  --toggle-size-x:               var(--num-48);
+  --toggle-rounded-outside:      var(--rounded-xs);
+  --toggle-rounded-inside:       var(--rounded-3xs);
+  --toggle-padding-inside:       var(--padding-sm);
+  --toggle-padding-outside:      var(--padding-sm);
+  --toggle-default-border-width: var(--border-width-sm-base);
+  --toggle-default-ring-border-spread: var(--border-width-none);
+  --toggle-default-ring-surface-spread: var(--border-width-none);
+  --toggle-hover-border-width:   var(--border-width-base);
+  --toggle-hover-ring-border-spread: var(--border-width-base);
+  --toggle-hover-ring-surface-spread: var(--border-width-md);
+  --toggle-focus-border-width:   var(--border-width-base);
+  --toggle-focus-ring-border-spread: var(--border-width-md);
+  --toggle-focus-ring-surface-spread: var(--border-width-lg);
+  --toggle-active-border-width:  var(--border-width-base);
+  --toggle-active-ring-border-spread: var(--border-width-base);
+  --toggle-active-ring-surface-spread: var(--border-width-md);
+}
+
+/* ── LG ──────────────────────────────────────────────────────── */
+[data-size="lg"] {
+  --size-avatar:         var(--num-40);   /* 40px */
+  --size-avatar-initial: var(--num-20);   /* 20px */
+  --size-button-text: var(--text-size-lg);
+  --size-button-icon: var(--size-icon-base);
+  --size-button-x:    var(--padding-md);
+  --size-button-y:    var(--padding-md);
+  --size-tags-text: var(--text-size-lg);
+  --size-tags-icon: var(--size-icon-base);
+  --size-tags-x:    var(--padding-md);
+  --size-tags-y:    var(--padding-md);
+  --size-pill-text: var(--text-size-lg);
+  --size-pill-icon: var(--size-icon-sm);
+  --size-pill-x:    var(--padding-md);
+  --size-pill-y:    var(--padding-md);
+  --toggle-size:                 var(--num-44);
+  --toggle-size-x:               var(--num-44);
+  --toggle-rounded-outside:      var(--rounded-base);
+  --toggle-rounded-inside:       var(--rounded-xs);
+  --toggle-padding-inside:       var(--padding-base-sm);
+  --toggle-padding-outside:      var(--padding-base-sm);
+  --toggle-default-border-width: var(--border-width-base);
+  --toggle-default-ring-border-spread: var(--border-width-none);
+  --toggle-default-ring-surface-spread: var(--border-width-none);
+  --toggle-hover-border-width:   var(--border-width-md);
+  --toggle-hover-ring-border-spread: var(--border-width-md-base);
+  --toggle-hover-ring-surface-spread: var(--border-width-lg);
+  --toggle-focus-border-width:   var(--border-width-base);
+  --toggle-focus-ring-border-spread: var(--border-width-md);
+  --toggle-focus-ring-surface-spread: var(--border-width-lg);
+  --toggle-active-border-width:  var(--border-width-md-base);
+  --toggle-active-ring-border-spread: var(--border-width-md-base);
+  --toggle-active-ring-surface-spread: var(--border-width-lg);
+}
+
+/* ── XL / STATIC ─────────────────────────────────────────────── */
+[data-size="xl"] {
+  --size-avatar:         var(--num-48);   /* 48px */
+  --size-avatar-initial: var(--num-24);   /* 24px */
+  --size-button-text: var(--text-size-xl);
+  --size-button-icon: var(--size-icon-md);
+  --size-button-x:    var(--padding-md);
+  --size-button-y:    var(--padding-md);
+  --size-tags-text: var(--text-size-xl);
+  --size-tags-icon: var(--size-icon-md);
+  --size-tags-x:    var(--padding-md);
+  --size-tags-y:    var(--padding-md);
+  --size-pill-text: var(--text-size-xl);
+  --size-pill-icon: var(--size-icon-md);
+  --size-pill-x:    var(--padding-md);
+  --size-pill-y:    var(--padding-md);
+  --toggle-size:                 var(--num-48);
+  --toggle-size-x:               var(--num-48);
+  --toggle-rounded-outside:      var(--rounded-sm);
+  --toggle-rounded-inside:       var(--rounded-sm);
+  --toggle-padding-inside:       var(--padding-base);
+  --toggle-padding-outside:      var(--padding-base-sm);
+  --toggle-default-border-width: var(--border-width-base);
+  --toggle-default-ring-border-spread: var(--border-width-none);
+  --toggle-default-ring-surface-spread: var(--border-width-none);
+  --toggle-hover-border-width:   var(--border-width-md);
+  --toggle-hover-ring-border-spread: var(--border-width-md-base);
+  --toggle-hover-ring-surface-spread: var(--border-width-lg);
+  --toggle-focus-border-width:   var(--border-width-md);
+  --toggle-focus-ring-border-spread: var(--border-width-lg);
+  --toggle-focus-ring-surface-spread: var(--border-width-xl);
+  --toggle-active-border-width:  var(--border-width-md-base);
+  --toggle-active-ring-border-spread: var(--border-width-md-base);
+  --toggle-active-ring-surface-spread: var(--border-width-lg);
+}

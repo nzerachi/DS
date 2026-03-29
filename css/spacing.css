@@ -1,0 +1,84 @@
+/* =============================================================
+   SPACING  —  padding, gap, border-width, border-radius
+   All values in rem.
+   ============================================================= */
+
+:root {
+
+  /* -----------------------------------------------------------
+     BORDER WIDTH
+     ----------------------------------------------------------- */
+  --border-width-none:    var(--num-0);
+  --border-width-2xs:     var(--num-025);   /* 0.25px  */
+  --border-width-xs:      var(--num-05);    /* 0.5px   */
+  --border-width-sm:      var(--num-1);     /* 1px     */
+  --border-width-sm-base: var(--num-1_5);   /* 1.5px   */
+  --border-width-base:    var(--num-2);     /* 2px     */
+  --border-width-md-base: var(--num-3);     /* 3px     */
+  --border-width-md:      var(--num-4);     /* 4px     */
+  --border-width-lg:      var(--num-6);     /* 6px     */
+  --border-width-xl:      var(--num-8);     /* 8px     */
+  --border-width-2xl:     var(--num-12);    /* 12px    */
+  --border-width-3xl:     var(--num-14);    /* 14px    */
+
+  /* -----------------------------------------------------------
+     BORDER RADIUS
+     ----------------------------------------------------------- */
+  --rounded-full: 624.9375rem;  /* ~9999px  */
+  --rounded-none: var(--num-0);
+  --rounded-3xs:  var(--num-2);     /* 2px   */
+  --rounded-2xs:  var(--num-4);     /* 4px   */
+  --rounded-xs:   var(--num-6);     /* 6px   */
+  --rounded-sm:   var(--num-8);     /* 8px   */
+  --rounded-base: var(--num-12);    /* 12px  */
+  --rounded-md:   var(--num-16);    /* 16px  */
+  --rounded-lg:   var(--num-24);    /* 24px  */
+  --rounded-xl:   var(--num-32);    /* 32px  */
+  --rounded-2xl:  var(--num-48);    /* 48px  */
+  --rounded-3xl:  var(--num-64);    /* 64px  */
+
+  /* -----------------------------------------------------------
+     PADDING
+     ----------------------------------------------------------- */
+  --padding-none:     var(--num-0);
+  --padding-3xs:      var(--num-1);     /* 1px    */
+  --padding-2_3xs:    var(--num-1_5);   /* 1.5px  */
+  --padding-2xs:      var(--num-2);     /* 2px    */
+  --padding-xs:       var(--num-3);     /* 3px    */
+  --padding-sm:       var(--num-4);     /* 4px    */
+  --padding-base-sm:  var(--num-6);     /* 6px    */
+  --padding-base:     var(--num-8);     /* 8px    */
+  --padding-base-lg:  var(--num-10);    /* 10px   */
+  --padding-md:       var(--num-12);    /* 12px   */
+  --padding-md-lg:    var(--num-14);    /* 14px   */
+  --padding-lg:       var(--num-16);    /* 16px   */
+  --padding-xl:       var(--num-18);    /* 18px   */
+  --padding-2xl:      var(--num-24);    /* 24px   */
+  --padding-3xl:      var(--num-32);    /* 32px   */
+  --padding-4xl:      var(--num-48);    /* 48px   */
+  --padding-5xl:      var(--num-64);    /* 64px   */
+  --padding-6xl:      var(--num-84);    /* 84px   */
+  --padding-7xl:      var(--num-96);    /* 96px   */
+  --padding-8xl:      var(--num-128);   /* 128px  */
+
+  /* -----------------------------------------------------------
+     GAP
+     ----------------------------------------------------------- */
+  --gap-neg-md: var(--num-neg-8);  /* -8px   */
+  --gap-neg-xs: var(--num-neg-4);  /* -4px   */
+  --gap-0:      var(--num-0);
+  --gap-2xs:    var(--num-2);      /* 2px    */
+  --gap-xs:     var(--num-4);      /* 4px    */
+  --gap-sm:     var(--num-6);      /* 6px    */
+  --gap-md:     var(--num-8);      /* 8px    */
+  --gap-lg:     var(--num-12);     /* 12px   */
+  --gap-xl:     var(--num-16);     /* 16px   */
+  --gap-2xl:    var(--num-18);     /* 18px   */
+  --gap-3xl:    var(--num-24);     /* 24px   */
+  --gap-4xl:    var(--num-32);     /* 32px   */
+  --gap-5xl:    var(--num-48);     /* 48px   */
+  --gap-6xl:    var(--num-64);     /* 64px   */
+  --gap-7xl:    var(--num-84);     /* 84px   */
+  --gap-8xl:    var(--num-96);     /* 96px   */
+  --gap-9xl:    var(--num-128);    /* 128px  */
+}

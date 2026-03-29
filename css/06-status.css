@@ -1,0 +1,156 @@
+/* =============================================================
+   06 — STATUS  (default / hover / focus / active / disabled)
+   Selects which interaction-state colours from layer 05 are
+   active right now.  Disabled mirrors default at 40 % opacity.
+
+   Primary:  CSS pseudo-classes on [data-priority] / [data-toggle]
+             — accessible, works across mouse, keyboard, and touch.
+   Override: data-status="default|hover|focus|active|disabled"
+             — Storybook / forced states only.
+             When data-status is present it takes full precedence;
+             pseudo-class rules are suppressed via :not([data-status]).
+   ============================================================= */
+
+/* ── DEFAULT (initial) ───────────────────────────────────────── */
+/* Also targets [data-priority] and [data-toggle] directly so that
+   --priority-* and --toggle-* vars are set ON the interactive element
+   (not just inherited from :root). This ensures the var() chain that
+   references --default-surface, ---style-*, etc. resolves in the
+   element's own context rather than the root context. */
+:root,
+[data-status="default"],
+[data-priority]:not([data-status]):not(:hover):not(:focus-visible):not(:active):not(:disabled),
+[data-toggle]:not([data-status]):not(:hover):not(:focus-visible):not(:active):not(:disabled) {
+  --priority-base:           var(--default-base);
+  --priority-surface:        var(--default-surface);
+  --priority-border:         var(--default-border);
+  --priority-content:        var(--default-content);
+  --priority-ring-border:    var(--default-ring-border);
+  --priority-ring-surface:   var(--default-ring-surface);
+  --priority-border-width:   var(--border-width);
+  --priority-ring-border-spread:  0;
+  --priority-ring-surface-spread: 0;
+
+  --toggle-base:             var(--default-base);
+  --toggle-surface:          var(--default-surface);
+  --toggle-border:           var(--default-border);
+  --toggle-content:          var(--default-content);
+  --toggle-ring-border:      var(--default-ring-border);
+  --toggle-ring-surface:     var(--default-ring-surface);
+  --toggle-border-width:     var(--toggle-default-border-width);
+  --toggle-ring-border-spread:  var(--toggle-default-ring-border-spread);
+  --toggle-ring-surface-spread: var(--toggle-default-ring-surface-spread);
+
+  --component-opacity: 1;
+}
+
+/* ── HOVER ───────────────────────────────────────────────────── */
+[data-priority]:hover:not(:disabled):not([data-status]),
+[data-toggle]:hover:not(:disabled):not([data-status]),
+[data-status="hover"] {
+  --priority-base:           var(--hover-base);
+  --priority-surface:        var(--hover-surface);
+  --priority-border:         var(--hover-border);
+  --priority-content:        var(--hover-content);
+  --priority-ring-border:    var(--hover-ring-border);
+  --priority-ring-surface:   var(--hover-ring-surface);
+  --priority-border-width:   var(--border-width);
+  --priority-ring-border-spread:  0;
+  --priority-ring-surface-spread: 0.125rem; /* 2px — halo layer sits just inside the border */
+
+  --toggle-surface:          var(--hover-surface);
+  --toggle-border:           var(--hover-border);
+  --toggle-ring-border:      var(--hover-ring-border);
+  --toggle-ring-surface:     var(--hover-ring-surface);
+  --toggle-border-width:     var(--toggle-hover-border-width);
+  --toggle-ring-border-spread:  var(--toggle-hover-ring-border-spread);
+  --toggle-ring-surface-spread: var(--toggle-hover-ring-surface-spread);
+
+  --component-opacity: 1;
+}
+
+/* ── FOCUS ───────────────────────────────────────────────────── */
+/* :focus-visible targets keyboard/assistive tech focus only,
+   intentionally excluding mouse-click focus for cleaner visuals. */
+[data-priority]:focus-visible:not([data-status]),
+[data-toggle]:focus-visible:not([data-status]),
+[data-status="focus"] {
+  --priority-base:           var(--focus-base);
+  --priority-surface:        var(--focus-surface);
+  --priority-border:         var(--focus-border);
+  --priority-content:        var(--focus-content);
+  --priority-ring-border:    var(--focus-ring-border);
+  --priority-ring-surface:   var(--focus-ring-surface);
+  --priority-border-width:   var(--border-width);
+  --priority-ring-border-spread:  0.25rem;  /* 4px — outer shadow; inner 2px covered by halo, showing 2px of ring */
+  --priority-ring-surface-spread: 0.125rem; /* 2px — halo sits just inside the 2px border */
+
+  --toggle-base:             var(--focus-base);
+  --toggle-surface:          var(--focus-surface);
+  --toggle-border:           var(--focus-border);
+  --toggle-content:          var(--focus-content);
+  --toggle-ring-border:      var(--focus-ring-border);
+  --toggle-ring-surface:     var(--focus-ring-surface);
+  --toggle-border-width:     var(--toggle-focus-border-width);
+  --toggle-ring-border-spread:  var(--toggle-focus-ring-border-spread);
+  --toggle-ring-surface-spread: var(--toggle-focus-ring-surface-spread);
+
+  --component-opacity: 1;
+}
+
+/* ── ACTIVE ──────────────────────────────────────────────────── */
+[data-priority]:active:not(:disabled):not([data-status]),
+[data-toggle]:active:not(:disabled):not([data-status]),
+[data-status="active"] {
+  --priority-base:           var(--active-base);
+  --priority-surface:        var(--active-surface);
+  --priority-border:         var(--active-border);
+  --priority-content:        var(--active-content);
+  --priority-ring-border:    var(--active-ring-border);
+  --priority-ring-surface:   var(--active-ring-surface);
+  --priority-border-width:   var(--border-width);
+  --priority-ring-border-spread:  0.25rem;  /* 4px — outer shadow; 2px ring visible beyond the halo */
+  --priority-ring-surface-spread: 0.125rem; /* 2px — halo sits just inside the 2px border */
+
+  --toggle-base:             var(--active-base);
+  --toggle-surface:          var(--active-surface);
+  --toggle-border:           var(--active-border);
+  --toggle-content:          var(--active-content);
+  --toggle-ring-border:      var(--active-ring-border);
+  --toggle-ring-surface:     var(--active-ring-surface);
+  --toggle-border-width:     var(--toggle-active-border-width);
+  --toggle-ring-border-spread:  var(--toggle-active-ring-border-spread);
+  --toggle-ring-surface-spread: var(--toggle-active-ring-surface-spread);
+
+  --component-opacity: 1;
+}
+
+/* ── DISABLED ────────────────────────────────────────────────── */
+/* :disabled targets native HTML disabled attribute — no JS needed.
+   data-status="disabled" remains available for Storybook. */
+[data-priority]:disabled,
+[data-toggle]:disabled,
+[data-status="disabled"] {
+  --priority-base:           var(--default-base);
+  --priority-surface:        var(--default-surface);
+  --priority-border:         var(--default-border);
+  --priority-content:        var(--default-content);
+  --priority-ring-border:    var(--default-ring-border);
+  --priority-ring-surface:   var(--default-ring-surface);
+  --priority-border-width:   var(--border-width);
+  --priority-ring-border-spread:  0;
+  --priority-ring-surface-spread: 0;
+
+  --toggle-base:             var(--default-base);
+  --toggle-surface:          var(--default-surface);
+  --toggle-border:           var(--default-border);
+  --toggle-content:          var(--default-content);
+  --toggle-ring-border:      var(--default-ring-border);
+  --toggle-ring-surface:     var(--default-ring-surface);
+  --toggle-border-width:     var(--toggle-default-border-width);
+  --toggle-ring-border-spread:  var(--toggle-default-ring-border-spread);
+  --toggle-ring-surface-spread: var(--toggle-default-ring-surface-spread);
+
+  --component-opacity: 0.4;
+  pointer-events: none;
+}

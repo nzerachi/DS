@@ -1,0 +1,96 @@
+/* =============================================================
+   04 — STYLE  (grey / cta / brand / alert)
+   Unifies all sub-styles into a single normalized 13-step
+   scale used by all downstream layers.
+
+   --style-00  always = grey-eclipse-01  (absolute bg anchor)
+   --style-12  always = grey-eclipse-11  (absolute fg anchor)
+   --style-01 … --style-11  = active color family steps
+
+   Usage:  data-style="grey|cta|brand|alert"
+   ============================================================= */
+
+/* ── GREY (default) ──────────────────────────────────────────── */
+:root,
+[data-style="grey"] {
+  ---style-00: var(--grey-eclipse-01);
+  ---style-01: var(--grey-01);
+  ---style-02: var(--grey-02);
+  ---style-03: var(--grey-03);
+  ---style-04: var(--grey-04);
+  ---style-05: var(--grey-05);
+  ---style-06: var(--grey-06);
+  ---style-07: var(--grey-07);
+  ---style-08: var(--grey-08);
+  ---style-09: var(--grey-09);
+  ---style-10: var(--grey-10);
+  ---style-11: var(--grey-11);
+  ---style-12: var(--grey-eclipse-11);
+  ---style-transparent: var(--color-transparent);
+  ---style-overlay-muted:  var(--grey-overlay-muted);
+  ---style-overlay-base:   var(--grey-overlay-base);
+  ---style-overlay-strong: var(--grey-overlay-strong);
+}
+
+/* ── CTA ─────────────────────────────────────────────────────── */
+[data-style="cta"] {
+  ---style-00: var(--grey-eclipse-01);
+  ---style-01: var(--cta-01);
+  ---style-02: var(--cta-02);
+  ---style-03: var(--cta-03);
+  ---style-04: var(--cta-04);
+  ---style-05: var(--cta-05);
+  ---style-06: var(--cta-06);
+  ---style-07: var(--cta-07);
+  ---style-08: var(--cta-08);
+  ---style-09: var(--cta-09);
+  ---style-10: var(--cta-10);
+  ---style-11: var(--cta-11);
+  ---style-12: var(--grey-eclipse-11);
+  ---style-transparent: var(--color-transparent);
+  ---style-overlay-muted:  var(--cta-overlay-muted);
+  ---style-overlay-base:   var(--cta-overlay-base);
+  ---style-overlay-strong: var(--cta-overlay-strong);
+}
+
+/* ── BRAND ───────────────────────────────────────────────────── */
+[data-style="brand"] {
+  ---style-00: var(--grey-eclipse-01);
+  ---style-01: var(--brand-01);
+  ---style-02: var(--brand-02);
+  ---style-03: var(--brand-03);
+  ---style-04: var(--brand-04);
+  ---style-05: var(--brand-05);
+  ---style-06: var(--brand-06);
+  ---style-07: var(--brand-07);
+  ---style-08: var(--brand-08);
+  ---style-09: var(--brand-09);
+  ---style-10: var(--brand-10);
+  ---style-11: var(--brand-11);
+  ---style-12: var(--grey-eclipse-11);
+  ---style-transparent: var(--color-transparent);
+  ---style-overlay-muted:  var(--brand-overlay-muted);
+  ---style-overlay-base:   var(--brand-overlay-base);
+  ---style-overlay-strong: var(--brand-overlay-strong);
+}
+
+/* ── ALERT ───────────────────────────────────────────────────── */
+[data-style="alert"] {
+  ---style-00: var(--grey-eclipse-01);
+  ---style-01: var(--alert-01);
+  ---style-02: var(--alert-02);
+  ---style-03: var(--alert-03);
+  ---style-04: var(--alert-04);
+  ---style-05: var(--alert-05);
+  ---style-06: var(--alert-06);
+  ---style-07: var(--alert-07);
+  ---style-08: var(--alert-08);
+  ---style-09: var(--alert-09);
+  ---style-10: var(--alert-10);
+  ---style-11: var(--alert-11);
+  ---style-12: var(--grey-eclipse-11);
+  ---style-transparent: var(--color-transparent);
+  ---style-overlay-muted:  var(--alert-overlay-muted);
+  ---style-overlay-base:   var(--alert-overlay-base);
+  ---style-overlay-strong: var(--alert-overlay-strong);
+}

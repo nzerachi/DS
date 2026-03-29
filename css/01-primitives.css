@@ -1,0 +1,264 @@
+/* =============================================================
+   01 — PRIMITIVES
+   Raw values only. Nothing references these directly in
+   components — all consumption goes through semantic layers.
+   ============================================================= */
+
+:root {
+
+  /* -----------------------------------------------------------
+     NUMBER SCALE  (all values in rem; px shown as comment)
+     ----------------------------------------------------------- */
+  --num-neg-8:  -0.5rem;      /* -8px  */
+  --num-neg-4:  -0.25rem;     /* -4px  */
+  --num-0:       0;
+  --num-025:     0.015625rem; /* 0.25px */
+  --num-05:      0.03125rem;  /* 0.5px  */
+  --num-1:       0.0625rem;   /* 1px    */
+  --num-1_5:     0.09375rem;  /* 1.5px  */
+  --num-2:       0.125rem;    /* 2px    */
+  --num-3:       0.1875rem;   /* 3px    */
+  --num-4:       0.25rem;     /* 4px    */
+  --num-6:       0.375rem;    /* 6px    */
+  --num-8:       0.5rem;      /* 8px    */
+  --num-10:      0.625rem;    /* 10px   */
+  --num-12:      0.75rem;     /* 12px   */
+  --num-14:      0.875rem;    /* 14px   */
+  --num-16:      1rem;        /* 16px   */
+  --num-18:      1.125rem;    /* 18px   */
+  --num-20:      1.25rem;     /* 20px   */
+  --num-24:      1.5rem;      /* 24px   */
+  --num-28:      1.75rem;     /* 28px   */
+  --num-32:      2rem;        /* 32px   */
+  --num-36:      2.25rem;     /* 36px   */
+  --num-40:      2.5rem;      /* 40px   */
+  --num-44:      2.75rem;     /* 44px   */
+  --num-48:      3rem;        /* 48px   */
+  --num-52:      3.25rem;     /* 52px   */
+  --num-56:      3.5rem;      /* 56px   */
+  --num-60:      3.75rem;     /* 60px   */
+  --num-64:      4rem;        /* 64px   */
+  --num-68:      4.25rem;     /* 68px   */
+  --num-72:      4.5rem;      /* 72px   */
+  --num-76:      4.75rem;     /* 76px   */
+  --num-80:      5rem;        /* 80px   */
+  --num-84:      5.25rem;     /* 84px   */
+  --num-88:      5.5rem;      /* 88px   */
+  --num-92:      5.75rem;     /* 92px   */
+  --num-96:      6rem;        /* 96px   */
+  --num-100:     6.25rem;     /* 100px  */
+  --num-104:     6.5rem;      /* 104px  */
+  --num-108:     6.75rem;     /* 108px  */
+  --num-112:     7rem;        /* 112px  */
+  --num-116:     7.25rem;     /* 116px  */
+  --num-120:     7.5rem;      /* 120px  */
+  --num-128:     8rem;        /* 128px  */
+  --num-256:     16rem;       /* 256px  */
+  --num-400:     25rem;       /* 400px  */
+  --num-512:     32rem;       /* 512px  */
+
+  /* -----------------------------------------------------------
+     ECLIPSE  (warm near-black → warm white)
+     ----------------------------------------------------------- */
+  --color-eclipse-01:  rgba(255, 255, 255, 1);
+  --color-eclipse-02:  rgba(240, 237, 238, 1);
+  --color-eclipse-03:  rgba(224, 219, 220, 1);
+  --color-eclipse-04:  rgba(197, 191, 191, 1);
+  --color-eclipse-05:  rgba(169, 159, 160, 1);
+  --color-eclipse-06:  rgba(103, 103, 103, 1);
+  --color-eclipse-07:  rgba(73,  73,  73,  1);
+  --color-eclipse-08:  rgba(41,  41,  41,  1);
+  --color-eclipse-09:  rgba(28,  28,  28,  1);
+  --color-eclipse-10:  rgba(20,  20,  20,  1);
+  --color-eclipse-11:  rgba(0,   0,   0,   1);
+
+  /* -----------------------------------------------------------
+     ONYX  (pure cool grey scale)
+     ----------------------------------------------------------- */
+  --color-onyx-01:  rgba(255, 255, 255, 1);
+  --color-onyx-02:  rgba(237, 237, 237, 1);
+  --color-onyx-03:  rgba(212, 212, 212, 1);
+  --color-onyx-04:  rgba(180, 180, 180, 1);
+  --color-onyx-05:  rgba(153, 153, 153, 1);
+  --color-onyx-06:  rgba(119, 119, 119, 1);
+  --color-onyx-07:  rgba(89,  89,  89,  1);
+  --color-onyx-08:  rgba(61,  61,  61,  1);
+  --color-onyx-09:  rgba(44,  44,  44,  1);
+  --color-onyx-10:  rgba(26,  26,  26,  1);
+  --color-onyx-11:  rgba(20,  20,  20,  1);
+
+  /* -----------------------------------------------------------
+     ECHO  (muted mid-grey scale)
+     ----------------------------------------------------------- */
+  --color-echo-01:  rgba(247, 247, 247, 1);
+  --color-echo-02:  rgba(224, 224, 224, 1);
+  --color-echo-03:  rgba(192, 192, 192, 1);
+  --color-echo-04:  rgba(160, 160, 160, 1);
+  --color-echo-05:  rgba(138, 138, 138, 1);
+  --color-echo-06:  rgba(124, 124, 124, 1);
+  --color-echo-07:  rgba(112, 112, 112, 1);
+  --color-echo-08:  rgba(102, 102, 102, 1);
+  --color-echo-09:  rgba(82,  82,  82,  1);
+  --color-echo-10:  rgba(46,  46,  46,  1);
+  --color-echo-11:  rgba(31,  31,  31,  1);
+
+  /* -----------------------------------------------------------
+     NEPTUNE  (blue)
+     ----------------------------------------------------------- */
+  --color-neptune-01:  rgba(235, 242, 246, 1);
+  --color-neptune-02:  rgba(194, 214, 227, 1);
+  --color-neptune-03:  rgba(164, 195, 214, 1);
+  --color-neptune-04:  rgba(123, 167, 195, 1);
+  --color-neptune-05:  rgba(97,  150, 183, 1);
+  --color-neptune-06:  rgba(58,  124, 165, 1);
+  --color-neptune-07:  rgba(53,  113, 150, 1);
+  --color-neptune-08:  rgba(41,  88,  117, 1);
+  --color-neptune-09:  rgba(32,  68,  91,  1);
+  --color-neptune-10:  rgba(24,  52,  69,  1);
+  --color-neptune-11:  rgba(16,  34,  45,  1);
+
+  /* -----------------------------------------------------------
+     URANUS  (sky blue)
+     ----------------------------------------------------------- */
+  --color-uranus-01:  rgba(242, 249, 251, 1);
+  --color-uranus-02:  rgba(216, 236, 243, 1);
+  --color-uranus-03:  rgba(197, 227, 237, 1);
+  --color-uranus-04:  rgba(171, 215, 228, 1);
+  --color-uranus-05:  rgba(154, 207, 223, 1);
+  --color-uranus-06:  rgba(129, 195, 215, 1);
+  --color-uranus-07:  rgba(117, 177, 196, 1);
+  --color-uranus-08:  rgba(92,  138, 153, 1);
+  --color-uranus-09:  rgba(71,  107, 118, 1);
+  --color-uranus-10:  rgba(54,  82,  90,  1);
+  --color-uranus-11:  rgba(23,  35,  38,  1);
+
+  /* -----------------------------------------------------------
+     JUPITER  (orange)
+     ----------------------------------------------------------- */
+  --color-jupiter-01:  rgba(255, 242, 231, 1);
+  --color-jupiter-02:  rgba(255, 215, 180, 1);
+  --color-jupiter-03:  rgba(255, 196, 144, 1);
+  --color-jupiter-04:  rgba(255, 169, 94,  1);
+  --color-jupiter-05:  rgba(255, 153, 62,  1);
+  --color-jupiter-06:  rgba(255, 127, 14,  1);
+  --color-jupiter-07:  rgba(232, 116, 13,  1);
+  --color-jupiter-08:  rgba(181, 90,  10,  1);
+  --color-jupiter-09:  rgba(140, 70,  8,   1);
+  --color-jupiter-10:  rgba(107, 53,  6,   1);
+  --color-jupiter-11:  rgba(58,  29,  3,   1);
+
+  /* -----------------------------------------------------------
+     SATURN  (amber / gold)
+     ----------------------------------------------------------- */
+  --color-saturn-01:  rgba(255, 247, 230, 1);
+  --color-saturn-02:  rgba(255, 229, 176, 1);
+  --color-saturn-03:  rgba(255, 216, 138, 1);
+  --color-saturn-04:  rgba(255, 199, 84,  1);
+  --color-saturn-05:  rgba(255, 188, 51,  1);
+  --color-saturn-06:  rgba(255, 171, 0,   1);
+  --color-saturn-07:  rgba(232, 156, 0,   1);
+  --color-saturn-08:  rgba(181, 121, 0,   1);
+  --color-saturn-09:  rgba(140, 94,  0,   1);
+  --color-saturn-10:  rgba(107, 72,  0,   1);
+  --color-saturn-11:  rgba(61,  41,  0,   1);
+
+  /* -----------------------------------------------------------
+     NEBULA  (purple)
+     ----------------------------------------------------------- */
+  --color-nebula-01:  rgba(217, 203, 230, 1);
+  --color-nebula-02:  rgba(205, 183, 225, 1);
+  --color-nebula-03:  rgba(189, 156, 222, 1);
+  --color-nebula-04:  rgba(166, 129, 202, 1);
+  --color-nebula-05:  rgba(153, 111, 195, 1);
+  --color-nebula-06:  rgba(115, 57,  172, 1);
+  --color-nebula-07:  rgba(105, 52,  157, 1);
+  --color-nebula-08:  rgba(82,  40,  122, 1);
+  --color-nebula-09:  rgba(63,  31,  95,  1);
+  --color-nebula-10:  rgba(48,  24,  72,  1);
+  --color-nebula-11:  rgba(31,  15,  46,  1);
+
+  /* -----------------------------------------------------------
+     COSMIC  (indigo / blue-violet)
+     ----------------------------------------------------------- */
+  --color-cosmic-01:  rgba(235, 237, 247, 1);
+  --color-cosmic-02:  rgba(194, 200, 229, 1);
+  --color-cosmic-03:  rgba(164, 173, 217, 1);
+  --color-cosmic-04:  rgba(122, 135, 199, 1);
+  --color-cosmic-05:  rgba(97,  112, 189, 1);
+  --color-cosmic-06:  rgba(57,  76,  172, 1);
+  --color-cosmic-07:  rgba(52,  69,  157, 1);
+  --color-cosmic-08:  rgba(40,  54,  122, 1);
+  --color-cosmic-09:  rgba(31,  42,  95,  1);
+  --color-cosmic-10:  rgba(24,  32,  72,  1);
+  --color-cosmic-11:  rgba(15,  20,  46,  1);
+
+  /* -----------------------------------------------------------
+     INFO  (teal)
+     ----------------------------------------------------------- */
+  --color-info-01:  rgba(234, 248, 246, 1);
+  --color-info-02:  rgba(190, 232, 228, 1);
+  --color-info-03:  rgba(159, 221, 215, 1);
+  --color-info-04:  rgba(115, 206, 197, 1);
+  --color-info-05:  rgba(88,  197, 186, 1);
+  --color-info-06:  rgba(46,  182, 169, 1);
+  --color-info-07:  rgba(39,  155, 143, 1);
+  --color-info-08:  rgba(25,  99,  93,  1);
+  --color-info-09:  rgba(17,  69,  65,  1);
+  --color-info-10:  rgba(12,  49,  46,  1);
+  --color-info-11:  rgba(8,   33,  30,  1);
+
+  /* -----------------------------------------------------------
+     SUCCESS  (green)
+     ----------------------------------------------------------- */
+  --color-success-01:  rgba(236, 249, 237, 1);
+  --color-success-02:  rgba(196, 235, 198, 1);
+  --color-success-03:  rgba(167, 226, 170, 1);
+  --color-success-04:  rgba(127, 212, 131, 1);
+  --color-success-05:  rgba(102, 204, 107, 1);
+  --color-success-06:  rgba(58,  174, 64,  1);
+  --color-success-07:  rgba(45,  136, 50,  1);
+  --color-success-08:  rgba(34,  102, 38,  1);
+  --color-success-09:  rgba(27,  80,  29,  1);
+  --color-success-10:  rgba(21,  61,  22,  1);
+  --color-success-11:  rgba(10,  30,  11,  1);
+
+  /* -----------------------------------------------------------
+     WARNING  (yellow)
+     ----------------------------------------------------------- */
+  --color-warning-01:  rgba(253, 250, 231, 1);
+  --color-warning-02:  rgba(248, 239, 179, 1);
+  --color-warning-03:  rgba(245, 231, 142, 1);
+  --color-warning-04:  rgba(240, 220, 91,  1);
+  --color-warning-05:  rgba(237, 213, 59,  1);
+  --color-warning-06:  rgba(233, 203, 10,  1);
+  --color-warning-07:  rgba(212, 185, 9,   1);
+  --color-warning-08:  rgba(107, 93,  5,   1);
+  --color-warning-09:  rgba(82,  71,  3,   1);
+  --color-warning-10:  rgba(51,  44,  2,   1);
+  --color-warning-11:  rgba(39,  34,  2,   1);
+
+  /* -----------------------------------------------------------
+     ERROR  (red)
+     ----------------------------------------------------------- */
+  --color-error-01:  rgba(249, 236, 236, 1);
+  --color-error-02:  rgba(235, 196, 196, 1);
+  --color-error-03:  rgba(226, 152, 152, 1);
+  --color-error-04:  rgba(212, 127, 127, 1);
+  --color-error-05:  rgba(204, 102, 102, 1);
+  --color-error-06:  rgba(190, 85,  85,  1);
+  --color-error-07:  rgba(174, 58,  58,  1);
+  --color-error-08:  rgba(136, 45,  45,  1);
+  --color-error-09:  rgba(105, 35,  35,  1);
+  --color-error-10:  rgba(80,  27,  27,  1);
+  --color-error-11:  rgba(31,  10,  10,  1);
+
+  /* -----------------------------------------------------------
+     TRANSPARENT
+     ----------------------------------------------------------- */
+  --color-transparent-light:    rgba(255, 255, 255, 0);
+  --color-transparent-dark:     rgba(0,   0,   0,   0);
+  --color-transparent-light-20: rgba(255, 255, 255, 0.2);
+  --color-transparent-dark-20:  rgba(0,   0,   0,   0.2);
+  --color-transparent-light-40: rgba(255, 255, 255, 0.4);
+  --color-transparent-dark-40:  rgba(0,   0,   0,   0.4);
+}

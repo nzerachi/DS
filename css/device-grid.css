@@ -1,0 +1,154 @@
+/* =============================================================
+   DEVICE  &  GRID
+   Viewport dimensions, gutter/margin values, and 12-column
+   grid span calculations per device and density variant.
+
+   All raw pixel values converted to rem (÷16).
+
+   Usage:
+     data-device="mobile|tablet|laptop|desktop"
+     data-grid="default|tight|relaxed|spacious"
+   ============================================================= */
+
+/* ── DEVICE : LAPTOP (default) ───────────────────────────────── */
+:root,
+[data-device="laptop"] {
+  --viewport-w:      80rem;     /* 1280px */
+  --viewport-min-w:  64rem;     /* 1024px */
+  --viewport-max-w:  90rem;     /* 1440px */
+  --viewport-h:      52rem;     /* 832px  */
+  --viewport-min-h:  48rem;     /* 768px  */
+  --viewport-max-h:  52rem;     /* 832px  */
+  --content-min-w:   61.5625rem;/* 985px  */
+  --content-max-w:   80rem;     /* 1280px */
+
+  /* Gutter options */
+  --gutter-none:     var(--gap-0);
+  --gutter-default:  var(--gap-2xl);   /* 18px */
+  --gutter-tight:    var(--gap-xl);    /* 16px */
+  --gutter-relaxed:  var(--gap-3xl);   /* 24px */
+  --gutter-spacious: var(--gap-4xl);   /* 32px */
+
+  /* Margin options */
+  --margin-none:     var(--padding-none);
+  --margin-default:  var(--padding-2xl);   /* 24px */
+  --margin-tight:    var(--padding-lg);    /* 16px */
+  --margin-relaxed:  var(--padding-3xl);   /* 32px */
+  --margin-spacious: var(--padding-4xl);   /* 48px */
+
+  /* Column widths — default density */
+  --col-w-default-min: 4.051875rem;  /* 64.83px */
+  --col-w-default-max: 6.21875rem;   /* 99.5px  */
+  --col-w-tight-min:   4.25rem;      /* 68px    */
+  --col-w-tight-max:   6.416875rem;  /* 102.67px */
+  --col-w-relaxed-min: 3.625rem;     /* 58px    */
+  --col-w-relaxed-max: 5.791875rem;  /* 92.67px */
+  --col-w-spacious-min:3rem;         /* 48px    */
+  --col-w-spacious-max:5.166875rem;  /* 82.67px */
+}
+
+/* ── DEVICE : MOBILE ─────────────────────────────────────────── */
+[data-device="mobile"] {
+  --viewport-w:      22.5rem;   /* 360px  */
+  --viewport-min-w:  20rem;     /* 320px  */
+  --viewport-max-w:  40rem;     /* 640px  */
+  --viewport-h:      50rem;     /* 800px  */
+  --viewport-min-h:  31.875rem; /* 510px  */
+  --viewport-max-h:  63.75rem;  /* 1020px */
+  --content-min-w:   15rem;     /* 240px  */
+  --content-max-w:   34rem;     /* 544px  */
+
+  --gutter-none:     var(--gap-0);
+  --gutter-default:  var(--gap-md);    /* 8px  */
+  --gutter-tight:    var(--gap-sm);    /* 6px  */
+  --gutter-relaxed:  var(--gap-lg);    /* 12px */
+  --gutter-spacious: var(--gap-2xl);   /* 18px */
+
+  --margin-none:     var(--padding-none);
+  --margin-default:  var(--padding-base);    /* 8px  */
+  --margin-tight:    var(--padding-base);    /* 8px  */
+  --margin-relaxed:  var(--padding-md);      /* 12px */
+  --margin-spacious: var(--padding-lg);      /* 16px */
+}
+
+/* ── DEVICE : TABLET ─────────────────────────────────────────── */
+[data-device="tablet"] {
+  --viewport-w:      48rem;     /* 768px  */
+  --viewport-min-w:  40rem;     /* 640px  */
+  --viewport-max-w:  64rem;     /* 1024px */
+  --viewport-h:      64rem;     /* 1024px */
+  --viewport-min-h:  48rem;     /* 768px  */
+  --viewport-max-h:  64rem;     /* 1024px */
+  --content-min-w:   32rem;     /* 512px  */
+  --content-max-w:   64rem;     /* 1024px */
+
+  --gutter-none:     var(--gap-0);
+  --gutter-default:  var(--gap-xl);    /* 16px */
+  --gutter-tight:    var(--gap-md);    /* 8px  */
+  --gutter-relaxed:  var(--gap-2xl);   /* 18px */
+  --gutter-spacious: var(--gap-4xl);   /* 32px */
+
+  --margin-none:     var(--padding-none);
+  --margin-default:  var(--padding-base-lg);  /* 10px */
+  --margin-tight:    var(--padding-base-lg);  /* 10px */
+  --margin-relaxed:  var(--padding-lg);       /* 16px */
+  --margin-spacious: var(--padding-2xl);      /* 24px */
+}
+
+/* ── DEVICE : DESKTOP ────────────────────────────────────────── */
+[data-device="desktop"] {
+  --viewport-w:      108rem;    /* 1728px */
+  --viewport-min-w:  90rem;     /* 1440px */
+  --viewport-max-w:  120rem;    /* 1920px */
+  --viewport-h:      69.8125rem;/* 1117px */
+  --viewport-min-h:  48rem;     /* 768px  */
+  --viewport-max-h:  69.8125rem;/* 1117px */
+  --content-min-w:   80rem;     /* 1280px */
+  --content-max-w:   90rem;     /* 1440px */
+
+  --gutter-none:     var(--gap-0);
+  --gutter-default:  var(--gap-3xl);   /* 24px */
+  --gutter-tight:    var(--gap-2xl);   /* 18px */
+  --gutter-relaxed:  var(--gap-4xl);   /* 32px */
+  --gutter-spacious: var(--gap-5xl);   /* 48px */
+
+  --margin-none:     var(--padding-none);
+  --margin-default:  var(--padding-3xl);   /* 32px  */
+  --margin-tight:    var(--padding-2xl);   /* 24px  */
+  --margin-relaxed:  var(--padding-5xl);   /* 64px  */
+  --margin-spacious: var(--padding-8xl);   /* 128px */
+}
+
+/* ── GRID DENSITY ────────────────────────────────────────────── */
+/* Selects gutter/margin and column span set for the active
+   device.  Apply on the grid container element.           */
+
+:root,
+[data-grid="default"] {
+  --grid-col-count:  12;
+  --grid-margin:     var(--margin-default);
+  --grid-gutter:     var(--gutter-default);
+  --col-span-min-1:  var(--col-w-default-min);
+  --col-span-min-2:  calc(var(--col-w-default-min) * 2 + var(--gutter-default));
+  --col-span-min-3:  calc(var(--col-w-default-min) * 3 + var(--gutter-default) * 2);
+  --col-span-min-4:  calc(var(--col-w-default-min) * 4 + var(--gutter-default) * 3);
+  --col-span-min-6:  calc(var(--col-w-default-min) * 6 + var(--gutter-default) * 5);
+  --col-span-min-8:  calc(var(--col-w-default-min) * 8 + var(--gutter-default) * 7);
+  --col-span-min-10: calc(var(--col-w-default-min) * 10 + var(--gutter-default) * 9);
+  --col-span-min-12: calc(var(--col-w-default-min) * 12 + var(--gutter-default) * 11);
+}
+
+[data-grid="tight"] {
+  --grid-margin:  var(--margin-tight);
+  --grid-gutter:  var(--gutter-tight);
+}
+
+[data-grid="relaxed"] {
+  --grid-margin:  var(--margin-relaxed);
+  --grid-gutter:  var(--gutter-relaxed);
+}
+
+[data-grid="spacious"] {
+  --grid-margin:  var(--margin-spacious);
+  --grid-gutter:  var(--gutter-spacious);
+}

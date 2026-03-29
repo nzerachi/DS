@@ -1,0 +1,37 @@
+/* =============================================================
+   UNIVERSAL DESIGN SYSTEM  —  Token Index
+   Import this single file to load all token layers in the
+   correct dependency order.
+
+   Layer load order:
+     1. Primitives     raw values, no references
+     2. Theme          dark/light palette direction
+     3. Sub-styles     family selectors (eclipse/nebula/etc.)
+     4. Style          unified --style-* scale
+     5. Priority/Toggle interaction state mappings
+     6. Status         active state selector
+     7. Semantic       component-ready names + levels
+     8. Spacing        padding, gap, border, radius
+     9. Typography     family, weight, size scale
+    10. Size           component dimensions
+    11. Device/Grid    responsive layout
+    12. Flags          boolean state tokens
+   ============================================================= */
+
+@import "./01-primitives.css";
+@import "./02-theme.css";
+@import "./03-sub-styles.css";
+@import "./04-style.css";
+@import "./05-priority-toggle.css";
+@import "./06-status.css";
+@import "./07-semantic.css";
+@import "./spacing.css";
+@import "./typography.css";
+@import "./size.css";
+@import "./device-grid.css";
+@import "./flags.css";
+
+body {
+  background: var(--base-00);
+  margin: 0;
+}

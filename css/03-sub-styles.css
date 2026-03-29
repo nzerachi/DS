@@ -1,0 +1,248 @@
+/* =============================================================
+   03 — SUB-STYLES
+   Selects which color family to use within each category.
+   Apply both a category attribute and a sub-style attribute.
+
+   Grey:   data-grey="eclipse|onyx|echo"
+   CTA:    data-cta="nebula|cosmic"
+   Brand:  data-brand="jupiter|uranus|neptune|saturn"
+   Alert:  data-alert="error|info|warning|success"
+   ============================================================= */
+
+/* ── GREY : ECLIPSE (default) ────────────────────────────────── */
+:root,
+[data-grey="eclipse"] {
+  --grey-01: var(--grey-eclipse-01);
+  --grey-02: var(--grey-eclipse-02);
+  --grey-03: var(--grey-eclipse-03);
+  --grey-04: var(--grey-eclipse-04);
+  --grey-05: var(--grey-eclipse-05);
+  --grey-06: var(--grey-eclipse-06);
+  --grey-07: var(--grey-eclipse-07);
+  --grey-08: var(--grey-eclipse-08);
+  --grey-09: var(--grey-eclipse-09);
+  --grey-10: var(--grey-eclipse-10);
+  --grey-11: var(--grey-eclipse-11);
+  --grey-overlay-muted:  var(--overlay-eclipse-light, var(--overlay-eclipse-dark));
+  --grey-overlay-base:   var(--overlay-eclipse-light-2, var(--overlay-eclipse-dark-2));
+  --grey-overlay-strong: var(--overlay-eclipse-light-3, var(--overlay-eclipse-dark-3));
+}
+
+/* ── GREY : ONYX ─────────────────────────────────────────────── */
+[data-grey="onyx"] {
+  --grey-01: var(--grey-onyx-01);
+  --grey-02: var(--grey-onyx-02);
+  --grey-03: var(--grey-onyx-03);
+  --grey-04: var(--grey-onyx-04);
+  --grey-05: var(--grey-onyx-05);
+  --grey-06: var(--grey-onyx-06);
+  --grey-07: var(--grey-onyx-07);
+  --grey-08: var(--grey-onyx-08);
+  --grey-09: var(--grey-onyx-09);
+  --grey-10: var(--grey-onyx-10);
+  --grey-11: var(--grey-onyx-11);
+  --grey-overlay-muted:  var(--grey-onyx-01);
+  --grey-overlay-base:   var(--grey-onyx-01);
+  --grey-overlay-strong: var(--grey-onyx-01);
+}
+
+/* ── GREY : ECHO ─────────────────────────────────────────────── */
+[data-grey="echo"] {
+  --grey-01: var(--grey-echo-01);
+  --grey-02: var(--grey-echo-02);
+  --grey-03: var(--grey-echo-03);
+  --grey-04: var(--grey-echo-04);
+  --grey-05: var(--grey-echo-05);
+  --grey-06: var(--grey-echo-06);
+  --grey-07: var(--grey-echo-07);
+  --grey-08: var(--grey-echo-08);
+  --grey-09: var(--grey-echo-09);
+  --grey-10: var(--grey-echo-10);
+  --grey-11: var(--grey-echo-11);
+  --grey-overlay-muted:  var(--grey-echo-01);
+  --grey-overlay-base:   var(--grey-echo-01);
+  --grey-overlay-strong: var(--grey-echo-01);
+}
+
+/* ── CTA : NEBULA (default) ──────────────────────────────────── */
+:root,
+[data-cta="nebula"] {
+  --cta-01: var(--cta-nebula-01);
+  --cta-02: var(--cta-nebula-02);
+  --cta-03: var(--cta-nebula-03);
+  --cta-04: var(--cta-nebula-04);
+  --cta-05: var(--cta-nebula-05);
+  --cta-06: var(--cta-nebula-06);
+  --cta-07: var(--cta-nebula-07);
+  --cta-08: var(--cta-nebula-08);
+  --cta-09: var(--cta-nebula-09);
+  --cta-10: var(--cta-nebula-10);
+  --cta-11: var(--cta-nebula-11);
+  --cta-overlay-muted:  var(--overlay-nebula-dark, var(--overlay-nebula-light));
+  --cta-overlay-base:   var(--overlay-nebula-dark-2, var(--overlay-nebula-light-2));
+  --cta-overlay-strong: var(--overlay-nebula-dark-3, var(--overlay-nebula-light-3));
+}
+
+/* ── CTA : COSMIC ────────────────────────────────────────────── */
+[data-cta="cosmic"] {
+  --cta-01: var(--cta-cosmic-01);
+  --cta-02: var(--cta-cosmic-02);
+  --cta-03: var(--cta-cosmic-03);
+  --cta-04: var(--cta-cosmic-04);
+  --cta-05: var(--cta-cosmic-05);
+  --cta-06: var(--cta-cosmic-06);
+  --cta-07: var(--cta-cosmic-07);
+  --cta-08: var(--cta-cosmic-08);
+  --cta-09: var(--cta-cosmic-09);
+  --cta-10: var(--cta-cosmic-10);
+  --cta-11: var(--cta-cosmic-11);
+  --cta-overlay-muted:  var(--cta-cosmic-01);
+  --cta-overlay-base:   var(--cta-cosmic-01);
+  --cta-overlay-strong: var(--cta-cosmic-01);
+}
+
+/* ── BRAND : JUPITER (default) ───────────────────────────────── */
+:root,
+[data-brand="jupiter"] {
+  --brand-01: var(--brand-jupiter-01);
+  --brand-02: var(--brand-jupiter-02);
+  --brand-03: var(--brand-jupiter-03);
+  --brand-04: var(--brand-jupiter-04);
+  --brand-05: var(--brand-jupiter-05);
+  --brand-06: var(--brand-jupiter-06);
+  --brand-07: var(--brand-jupiter-07);
+  --brand-08: var(--brand-jupiter-08);
+  --brand-09: var(--brand-jupiter-09);
+  --brand-10: var(--brand-jupiter-10);
+  --brand-11: var(--brand-jupiter-11);
+  --brand-overlay-muted:  var(--brand-jupiter-01);
+  --brand-overlay-base:   var(--brand-jupiter-01);
+  --brand-overlay-strong: var(--brand-jupiter-01);
+}
+
+/* ── BRAND : URANUS ──────────────────────────────────────────── */
+[data-brand="uranus"] {
+  --brand-01: var(--brand-uranus-01);
+  --brand-02: var(--brand-uranus-02);
+  --brand-03: var(--brand-uranus-03);
+  --brand-04: var(--brand-uranus-04);
+  --brand-05: var(--brand-uranus-05);
+  --brand-06: var(--brand-uranus-06);
+  --brand-07: var(--brand-uranus-07);
+  --brand-08: var(--brand-uranus-08);
+  --brand-09: var(--brand-uranus-09);
+  --brand-10: var(--brand-uranus-10);
+  --brand-11: var(--brand-uranus-11);
+  --brand-overlay-muted:  var(--brand-uranus-01);
+  --brand-overlay-base:   var(--brand-uranus-01);
+  --brand-overlay-strong: var(--brand-uranus-01);
+}
+
+/* ── BRAND : NEPTUNE ─────────────────────────────────────────── */
+[data-brand="neptune"] {
+  --brand-01: var(--brand-neptune-01);
+  --brand-02: var(--brand-neptune-02);
+  --brand-03: var(--brand-neptune-03);
+  --brand-04: var(--brand-neptune-04);
+  --brand-05: var(--brand-neptune-05);
+  --brand-06: var(--brand-neptune-06);
+  --brand-07: var(--brand-neptune-07);
+  --brand-08: var(--brand-neptune-08);
+  --brand-09: var(--brand-neptune-09);
+  --brand-10: var(--brand-neptune-10);
+  --brand-11: var(--brand-neptune-11);
+  --brand-overlay-muted:  var(--brand-neptune-01);
+  --brand-overlay-base:   var(--brand-neptune-01);
+  --brand-overlay-strong: var(--brand-neptune-01);
+}
+
+/* ── BRAND : SATURN ──────────────────────────────────────────── */
+[data-brand="saturn"] {
+  --brand-01: var(--brand-saturn-01);
+  --brand-02: var(--brand-saturn-02);
+  --brand-03: var(--brand-saturn-03);
+  --brand-04: var(--brand-saturn-04);
+  --brand-05: var(--brand-saturn-05);
+  --brand-06: var(--brand-saturn-06);
+  --brand-07: var(--brand-saturn-07);
+  --brand-08: var(--brand-saturn-08);
+  --brand-09: var(--brand-saturn-09);
+  --brand-10: var(--brand-saturn-10);
+  --brand-11: var(--brand-saturn-11);
+  --brand-overlay-muted:  var(--brand-saturn-01);
+  --brand-overlay-base:   var(--brand-saturn-01);
+  --brand-overlay-strong: var(--brand-saturn-01);
+}
+
+/* ── ALERT : ERROR (default) ─────────────────────────────────── */
+:root,
+[data-alert="error"] {
+  --alert-01: var(--alert-error-01);
+  --alert-02: var(--alert-error-02);
+  --alert-03: var(--alert-error-03);
+  --alert-04: var(--alert-error-04);
+  --alert-05: var(--alert-error-05);
+  --alert-06: var(--alert-error-06);
+  --alert-07: var(--alert-error-07);
+  --alert-08: var(--alert-error-08);
+  --alert-09: var(--alert-error-09);
+  --alert-10: var(--alert-error-10);
+  --alert-11: var(--alert-error-11);
+  --alert-overlay-muted:  var(--overlay-error-light, var(--overlay-error-dark));
+  --alert-overlay-base:   var(--overlay-error-light-2, var(--overlay-error-dark-2));
+  --alert-overlay-strong: var(--overlay-error-light-3, var(--overlay-error-dark-3));
+}
+
+/* ── ALERT : INFO ────────────────────────────────────────────── */
+[data-alert="info"] {
+  --alert-01: var(--alert-info-01);
+  --alert-02: var(--alert-info-02);
+  --alert-03: var(--alert-info-03);
+  --alert-04: var(--alert-info-04);
+  --alert-05: var(--alert-info-05);
+  --alert-06: var(--alert-info-06);
+  --alert-07: var(--alert-info-07);
+  --alert-08: var(--alert-info-08);
+  --alert-09: var(--alert-info-09);
+  --alert-10: var(--alert-info-10);
+  --alert-11: var(--alert-info-11);
+  --alert-overlay-muted:  var(--alert-info-01);
+  --alert-overlay-base:   var(--alert-info-01);
+  --alert-overlay-strong: var(--alert-info-01);
+}
+
+/* ── ALERT : WARNING ─────────────────────────────────────────── */
+[data-alert="warning"] {
+  --alert-01: var(--alert-warning-01);
+  --alert-02: var(--alert-warning-02);
+  --alert-03: var(--alert-warning-03);
+  --alert-04: var(--alert-warning-04);
+  --alert-05: var(--alert-warning-05);
+  --alert-06: var(--alert-warning-06);
+  --alert-07: var(--alert-warning-07);
+  --alert-08: var(--alert-warning-08);
+  --alert-09: var(--alert-warning-09);
+  --alert-10: var(--alert-warning-10);
+  --alert-11: var(--alert-warning-11);
+  --alert-overlay-muted:  var(--alert-warning-01);
+  --alert-overlay-base:   var(--alert-warning-01);
+  --alert-overlay-strong: var(--alert-warning-01);
+}
+
+/* ── ALERT : SUCCESS ─────────────────────────────────────────── */
+[data-alert="success"] {
+  --alert-01: var(--alert-success-01);
+  --alert-02: var(--alert-success-02);
+  --alert-03: var(--alert-success-03);
+  --alert-04: var(--alert-success-04);
+  --alert-05: var(--alert-success-05);
+  --alert-06: var(--alert-success-06);
+  --alert-07: var(--alert-success-07);
+  --alert-08: var(--alert-success-08);
+  --alert-09: var(--alert-success-09);
+  --alert-10: var(--alert-success-10);
+  --alert-11: var(--alert-success-11);
+  --alert-overlay-muted:  var(--alert-success-01);
+  --alert-overlay-base:   var(--alert-success-01);
+  --alert-overlay-strong: var(--alert-success-01);
+}

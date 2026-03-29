@@ -1,0 +1,138 @@
+/* =============================================================
+   FLAGS  —  boolean state tokens
+   These drive conditional rendering logic in components.
+   Values are string "true"/"false" for JS consumption, and
+   also set --component-opacity for CSS-driven disabled state.
+
+   Usage (apply on component root or ancestor):
+     data-disabled="true|false"
+     data-placement="right|left|center|none|top|bottom"
+     data-expanded="true|false"
+     data-visibility="true|false"
+     data-input-type="checkbox|switch|radio|card"
+   ============================================================= */
+
+/* ── DISABLED ────────────────────────────────────────────────── */
+:root,
+[data-disabled="false"] {
+  --is-disabled:     false;
+  --not-disabled:    true;
+  --component-opacity: 1;
+}
+[data-disabled="true"] {
+  --is-disabled:     true;
+  --not-disabled:    false;
+  --component-opacity: 0.4;
+  pointer-events: none;
+  cursor: not-allowed;
+}
+
+/* ── ICON PLACEMENT ──────────────────────────────────────────── */
+:root,
+[data-placement="right"] {
+  --icon-is-right:   true;
+  --icon-is-left:    false;
+  --icon-is-center:  false;
+  --icon-is-text:    true;
+  --icon-is-none:    false;
+  --icon-is-top:     false;
+  --icon-is-bottom:  false;
+}
+[data-placement="left"] {
+  --icon-is-right:   false;
+  --icon-is-left:    true;
+  --icon-is-center:  false;
+  --icon-is-text:    true;
+  --icon-is-none:    false;
+  --icon-is-top:     false;
+  --icon-is-bottom:  false;
+}
+[data-placement="center"] {
+  --icon-is-right:   false;
+  --icon-is-left:    false;
+  --icon-is-center:  true;
+  --icon-is-text:    false;
+  --icon-is-none:    false;
+  --icon-is-top:     false;
+  --icon-is-bottom:  false;
+}
+[data-placement="none"] {
+  --icon-is-right:   false;
+  --icon-is-left:    false;
+  --icon-is-center:  false;
+  --icon-is-text:    true;
+  --icon-is-none:    true;
+  --icon-is-top:     false;
+  --icon-is-bottom:  false;
+}
+[data-placement="top"] {
+  --icon-is-right:   false;
+  --icon-is-left:    false;
+  --icon-is-center:  false;
+  --icon-is-text:    false;
+  --icon-is-none:    false;
+  --icon-is-top:     true;
+  --icon-is-bottom:  false;
+}
+[data-placement="bottom"] {
+  --icon-is-right:   false;
+  --icon-is-left:    false;
+  --icon-is-center:  false;
+  --icon-is-text:    false;
+  --icon-is-none:    false;
+  --icon-is-top:     false;
+  --icon-is-bottom:  true;
+}
+
+/* ── EXPANDED ────────────────────────────────────────────────── */
+:root,
+[data-expanded="false"] {
+  --is-open:     false;
+  --is-closed:   true;
+}
+[data-expanded="true"] {
+  --is-open:     true;
+  --is-closed:   false;
+}
+
+/* ── VISIBILITY ──────────────────────────────────────────────── */
+:root,
+[data-visibility="false"] {
+  --has-description: false;
+  --has-button:      false;
+  --has-icon:        false;
+  --has-tip:         false;
+}
+[data-visibility="true"] {
+  --has-description: true;
+  --has-button:      true;
+  --has-icon:        true;
+  --has-tip:         true;
+}
+
+/* ── INPUT TYPE ──────────────────────────────────────────────── */
+:root,
+[data-input-type="checkbox"] {
+  --is-checkbox: true;
+  --is-switch:   false;
+  --is-radio:    false;
+  --is-card:     false;
+}
+[data-input-type="switch"] {
+  --is-checkbox: false;
+  --is-switch:   true;
+  --is-radio:    false;
+  --is-card:     false;
+}
+[data-input-type="radio"] {
+  --is-checkbox: false;
+  --is-switch:   false;
+  --is-radio:    true;
+  --is-card:     false;
+}
+[data-input-type="card"] {
+  --is-checkbox: false;
+  --is-switch:   false;
+  --is-radio:    false;
+  --is-card:     true;
+}

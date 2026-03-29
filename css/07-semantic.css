@@ -1,0 +1,176 @@
+/* =============================================================
+   07 — SEMANTIC  &  LEVELS
+   Maps resolved state tokens to component-ready semantic names.
+   Inverse flips the scale direction for reversed surfaces.
+
+   Usage:  data-semantic="theme|inverse"
+           data-level="00|01|02|03|04"
+   ============================================================= */
+
+/* ── SEMANTIC : THEME (default) ──────────────────────────────── */
+:root,
+[data-semantic="theme"] {
+  /* Base (background) scale */
+  --base-00: var(---style-00);
+  --base-01: var(---style-01);
+  --base-02: var(---style-02);
+  --base-03: var(---style-03);
+  --base-04: var(---style-04);
+
+  /* Surface scale */
+  --surface-00: var(---style-00);
+  --surface-01: var(---style-01);
+  --surface-02: var(---style-02);
+  --surface-03: var(---style-03);
+  --surface-04: var(---style-04);
+
+  /* Border scale */
+  --border-00: var(---style-12);
+  --border-01: var(---style-07);
+  --border-02: var(---style-08);
+  --border-03: var(---style-09);
+  --border-04: var(---style-10);
+
+  /* Content (text / icon) scale */
+  --content-00: var(---style-12);
+  --content-01: var(---style-08);
+  --content-02: var(---style-09);
+  --content-03: var(---style-10);
+  --content-04: var(---style-11);
+
+  /* Interactive passthrough */
+  --base-priority:    var(--priority-base);
+  --base-toggle:      var(--toggle-base);
+  --surface-priority: var(--priority-surface);
+  --surface-toggle:   var(--toggle-surface);
+  --border-priority:  var(--priority-border);
+  --border-toggle:    var(--toggle-border);
+  --content-priority: var(--priority-content);
+  --content-toggle:   var(--toggle-content);
+
+  /* Core passthrough */
+  --semantic-core-jupiter: var(--core-jupiter);
+  --semantic-core-saturn:  var(--core-saturn);
+  --semantic-core-neptune: var(--core-neptune);
+  --semantic-core-uranus:  var(--core-uranus);
+  --semantic-core-cosmic:  var(--core-cosmic);
+  --semantic-core-nebula:  var(--core-nebula);
+
+  /* Overlay */
+  --overlay-muted: var(---style-overlay-muted);
+}
+
+/* ── SEMANTIC : INVERSE ──────────────────────────────────────── */
+/* Reverses the style scale so the same step-index mappings as
+   [data-semantic="theme"] automatically resolve to the opposite
+   mode's colours:  dark → light appearance, light → dark appearance.
+
+   ---inv-N mirrors ---style-(12-N), inheriting the current theme's
+   resolution — no extra theme selectors needed.                    */
+[data-semantic="inverse"] {
+  /* Reversed scale aliases */
+  ---inv-00: var(---style-12);
+  ---inv-01: var(---style-11);
+  ---inv-02: var(---style-10);
+  ---inv-03: var(---style-09);
+  ---inv-04: var(---style-08);
+  ---inv-05: var(---style-07);
+  ---inv-06: var(---style-06);
+  ---inv-07: var(---style-05);
+  ---inv-08: var(---style-04);
+  ---inv-09: var(---style-03);
+  ---inv-10: var(---style-02);
+  ---inv-11: var(---style-01);
+  ---inv-12: var(---style-00);
+
+  /* Base (background) scale — same indices as theme */
+  --base-00: var(---inv-00);
+  --base-01: var(---inv-01);
+  --base-02: var(---inv-02);
+  --base-03: var(---inv-03);
+  --base-04: var(---inv-04);
+
+  /* Surface scale — same indices as theme */
+  --surface-00: var(---inv-00);
+  --surface-01: var(---inv-01);
+  --surface-02: var(---inv-02);
+  --surface-03: var(---inv-03);
+  --surface-04: var(---inv-04);
+
+  /* Border scale — same indices as theme */
+  --border-00: var(---inv-12);
+  --border-01: var(---inv-07);
+  --border-02: var(---inv-08);
+  --border-03: var(---inv-09);
+  --border-04: var(---inv-10);
+
+  /* Content (text / icon) scale — same indices as theme */
+  --content-00: var(---inv-12);
+  --content-01: var(---inv-08);
+  --content-02: var(---inv-09);
+  --content-03: var(---inv-10);
+  --content-04: var(---inv-11);
+
+  /* Interactive passthrough */
+  --base-priority:    var(--priority-base);
+  --base-toggle:      var(--toggle-base);
+  --surface-priority: var(--priority-surface);
+  --surface-toggle:   var(--toggle-surface);
+  --border-priority:  var(--priority-border);
+  --border-toggle:    var(--toggle-border);
+  --content-priority: var(--priority-content);
+  --content-toggle:   var(--toggle-content);
+
+  /* Core passthrough */
+  --semantic-core-jupiter: var(--core-jupiter);
+  --semantic-core-saturn:  var(--core-saturn);
+  --semantic-core-neptune: var(--core-neptune);
+  --semantic-core-uranus:  var(--core-uranus);
+  --semantic-core-cosmic:  var(--core-cosmic);
+  --semantic-core-nebula:  var(--core-nebula);
+
+  /* Overlay */
+  --overlay-muted: var(---style-overlay-muted);
+}
+
+/* ── LEVELS ──────────────────────────────────────────────────── */
+/* Each level provides a surface + paired content token for
+   elevation / depth in layout compositions.               */
+
+[data-level="00"] {
+  --level-surface: var(--surface-00);
+  --level-content: var(--content-00);
+}
+[data-level="01"] {
+  --level-surface: var(--surface-01);
+  --level-content: var(--content-01);
+}
+[data-level="02"] {
+  --level-surface: var(--surface-02);
+  --level-content: var(--content-02);
+}
+[data-level="03"] {
+  --level-surface: var(--surface-03);
+  --level-content: var(--content-03);
+}
+[data-level="04"] {
+  --level-surface: var(--surface-04);
+  --level-content: var(--content-04);
+}
+
+/* ── INTERACTIVE routing ─────────────────────────────────────── */
+/* data-interactive="priority" or "toggle"                       */
+[data-interactive="priority"] {
+  --interactive-base:         var(--priority-base);
+  --interactive-surface:      var(--priority-surface);
+  --interactive-border:       var(--priority-border);
+  --interactive-content:      var(--priority-content);
+  --interactive-border-width: var(--priority-border-width);
+}
+[data-interactive="toggle"] {
+  --interactive-base:         var(--toggle-base);
+  --interactive-surface:      var(--toggle-surface);
+  --interactive-border:       var(--toggle-border);
+  --interactive-content:      var(--toggle-content);
+  --interactive-border-width: var(--toggle-border-width);
+}

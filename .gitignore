@@ -1,0 +1,13 @@
+node_modules
+
+# MCP / API keys
+.mcp.json
+
+# Claude local config (personal account settings, permissions)
+.claude/
+
+# Logs
+*.log
+
+# Storybook build output
+storybook-static/
